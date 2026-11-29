@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "id": "direct-project-management",
+      "name": "프로젝트관리",
+      "action": "publish",
+      "version": "2026-11-30",
+      "date": "2026-11-30",
+      "summary": "공개용 SKILL.md 1개를 게시했습니다. 실행 스크립트는 비공개로 관리합니다."
+    },
+    {
       "id": "direct-skill-catalog-manager",
       "name": "skill-catalog-manager",
       "action": "install",
