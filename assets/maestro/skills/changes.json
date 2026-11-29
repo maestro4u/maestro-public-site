@@ -284,6 +284,14 @@
       "version": "9.1.0",
       "date": "2026-11-29",
       "summary": "devswha/patina v9.1.0 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 진입 스킬·Claude 연결 작성. 직접 입력할 때만 실행, codex-cli 백엔드 사용. upstream install.sh·플러그인 설치는 쓰지 않음."
+    },
+    {
+      "id": "direct-manhour-collection",
+      "name": "맨아워수집",
+      "action": "publish",
+      "version": "2026-11-30",
+      "date": "2026-11-30",
+      "summary": "공개용 SKILL.md 1개를 게시했습니다. 실행 스크립트는 별도 관리합니다."
     }
   ]
 }
