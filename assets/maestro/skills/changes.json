@@ -4,6 +4,14 @@
     {
       "id": "direct-project-management",
       "name": "프로젝트관리",
+      "action": "update",
+      "version": "2026-11-30.2",
+      "date": "2026-11-30",
+      "summary": "공개 SKILL.md에 중복 수집 방지, 중단 처리와 업로드 이어받기 절차를 반영했습니다."
+    },
+    {
+      "id": "direct-project-management",
+      "name": "프로젝트관리",
       "action": "publish",
       "version": "2026-11-30",
       "date": "2026-11-30",
