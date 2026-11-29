@@ -204,6 +204,86 @@
       "version": "0.5.0",
       "date": "2026-11-08",
       "summary": "Craft Anything v0.5.0 설치: 서명·공증된 macOS 앱(CLI 포함)과 에이전트 스킬. 스킬은 Codex 원본과 Claude 공유 연결, MIT·Apache 고지를 동반 파일로 보존. MCP 등록(setup --yes)은 하지 않음."
+    },
+    {
+      "id": "direct-slop-rewrite",
+      "name": "slop-rewrite",
+      "action": "install",
+      "version": "b6d3011",
+      "date": "2026-11-10",
+      "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+    },
+    {
+      "id": "direct-styleguide-builder",
+      "name": "styleguide-builder",
+      "action": "install",
+      "version": "b6d3011",
+      "date": "2026-11-10",
+      "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+    },
+    {
+      "id": "direct-taste-builder",
+      "name": "taste-builder",
+      "action": "install",
+      "version": "b6d3011",
+      "date": "2026-11-10",
+      "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+    },
+    {
+      "id": "claude-anthropic-skills-docx",
+      "name": "docx",
+      "action": "register",
+      "version": "2026-11-06",
+      "date": "2026-11-11",
+      "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+    },
+    {
+      "id": "claude-anthropic-skills-xlsx",
+      "name": "xlsx",
+      "action": "register",
+      "version": "2026-11-06",
+      "date": "2026-11-11",
+      "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+    },
+    {
+      "id": "claude-anthropic-skills-pptx",
+      "name": "pptx",
+      "action": "register",
+      "version": "2026-11-06",
+      "date": "2026-11-11",
+      "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+    },
+    {
+      "id": "claude-anthropic-skills-pdf",
+      "name": "pdf",
+      "action": "register",
+      "version": "2026-11-06",
+      "date": "2026-11-11",
+      "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+    },
+    {
+      "id": "direct-humanizer",
+      "name": "humanizer",
+      "action": "install",
+      "version": "4.0.0",
+      "date": "2026-11-29",
+      "summary": "blader/humanizer 고정 커밋 설치. Codex 원본과 Claude 연결. 자동 호출을 끄고 직접 호출하도록 설정. 플러그인 마켓플레이스·npx 설치는 쓰지 않음."
+    },
+    {
+      "id": "direct-humanizer-aboudjem",
+      "name": "humanizer-aboudjem",
+      "action": "install",
+      "version": "ae6ce56",
+      "date": "2026-11-29",
+      "summary": "Aboudjem/humanizer-skill 고정 커밋의 skills/humanizer 설치. 이름 충돌로 humanizer-aboudjem으로 변경. 직접 입력할 때만 실행."
+    },
+    {
+      "id": "direct-patina",
+      "name": "patina",
+      "action": "install",
+      "version": "9.1.0",
+      "date": "2026-11-29",
+      "summary": "devswha/patina v9.1.0 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 진입 스킬·Claude 연결 작성. 직접 입력할 때만 실행, codex-cli 백엔드 사용. upstream install.sh·플러그인 설치는 쓰지 않음."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-08",
+  "checked": "2026-11-11",
   "entries": [
     {
       "id": "direct-ask-matt",
@@ -10393,6 +10393,944 @@
           "title": "v0.5.0 릴리스",
           "url": "https://github.com/storytold/craft-anything/releases/tag/v0.5.0",
           "purpose": "설치한 서명·공증 앱과 체크섬",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "direct-slop-rewrite",
+      "name": "slop-rewrite",
+      "title": "한국어 윤문·AI 티 검토",
+      "category": "기록·문서",
+      "summary": "AI가 쓴 한국어 초안을 원칙(AI 티 규칙표)·문체 가이드(장피엠·업무·토스·개조식 보고서)·개인 취향 세 층위로 다시 쓰거나, 고치지 않고 검토·구조 진단만 합니다. LLM이 문장을 고치고 코드 검사기는 원문에 없던 숫자·인용이 생겼는지 확인합니다.",
+      "example": "slop-rewrite로 이 글 검토만 해줘. 고치지는 말고 AI 티 나는 곳만 짚어줘.",
+      "result": "<원본명>.taste.md 윤문본과 taste-notes.md 작업 기록(고친 것·뺀 것·검수 판정), 또는 검토 발견 목록",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "byungjunjang/slop-rewrite",
+      "created": "2026-09-14",
+      "modified": "2026-11-08T20:49:02+09:00",
+      "installed_at": "2026-11-09T22:12:49.541803+00:00",
+      "saved_at": "2026-11-09T22:12:49.541803+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "문서 산출물을 원칙(공용 AI 티 목록)·스타일가이드(줄글 장피엠·업무·토스 문체, 보고서 개조식 가이드라인, 등록한 내 가이드)·취향(taste/writing-taste.md) 세 레이어로 윤문·퇴고하고, 고쳐 달라는 말이 없으면 고치지 않고 검토·구조 진단·제안으로 답한다. 글의 종류로 가이드를 고르고, 가이드가 여럿이거나 애매하면 사용자에게 묻는다. 한국어 문서(글·보고서·공지·메일)를 윤문·퇴고하거나 AI 티·번역투를 없애 달라는 요청, 취향이나 특정 문체 가이드로 고쳐 달라는 요청, 고치지 말고 검토·검사만 해 달라는 요청, 두괄식·결론 위치·개요 상자 같은 구조 진단 요청에 쓴다. 예 · \"윤문해줘\", \"AI 티 없애줘\", \"장피엠 문체로 고쳐줘\", \"taste polish <파일>\", \"이 문서 검토만 해줘\", \"두괄식인지 진단해줘\", \"/slop-rewrite\". 코드·PR 검토에는 쓰지 않는다.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-slop-rewrite",
+          "version": "b6d3011",
+          "license": "MIT, Copyright (c) 2026 Byungjun Jang (repository root LICENSE). styleguides/*/corpus/ 원문과 예문은 MIT 범위 밖이며 권리는 원저작자에게 있다.",
+          "license_url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/byungjunjang/slop-rewrite",
+            "installed_upstream_commit": "b6d301120cfa0ceec90b80907f6110995dcc7395",
+            "skill_path": ".claude/skills/slop-rewrite",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.claude/skills/slop-rewrite/SKILL.md",
+            "bundle_version": "b6d3011"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "shared_repository_byte_identical": true,
+            "shared_repository_files": 264,
+            "companion_files": [
+              "LICENSE"
+            ],
+            "note": "The full repository tree (264 files) is kept byte-identical in one shared folder because the three skills share principles/, styleguides/, taste/ and the Python checkers. The installed SKILL.md is a short locally authored entry file (the README \"use from other projects\" pattern) that points to the upstream body and adds local priority rules. The files listed here are the upstream body files."
+          },
+          "bundle": {
+            "id": "slop-rewrite-skills",
+            "skill_count": 3,
+            "skill_names": [
+              "slop-rewrite",
+              "styleguide-builder",
+              "taste-builder"
+            ]
+          },
+          "files": [
+            {
+              "path": ".claude/skills/slop-rewrite/SKILL.md",
+              "bytes": 14513,
+              "sha256": "979b555891b902524a353b3c94c410e86d5c34497a16cc511219d3a4d7ce2aac",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.claude/skills/slop-rewrite/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": ".agents/skills/slop-rewrite/SKILL.md",
+              "bytes": 2842,
+              "sha256": "6a2680bd226913ada6ab882dda85ccf99e82f9183b8b4e6c94810a15b87d024f",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.agents/skills/slop-rewrite/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1070,
+              "sha256": "b9b19ac48553063dd77ac9b21c73680cf058d8e35c9d5ba98053743283966df6",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/LICENSE",
+              "origin": "upstream shared repository (LICENSE also copied into the local entry folder)"
+            }
+          ],
+          "dependency_audit": "Python 3 standard library for the rewrite and review checkers. styleguide-builder blog collection needs beautifulsoup4 and lxml (not installed by this task; already available in the current Python 3 environment). Rewrite and review modes start one sub-agent per run.",
+          "redistribution_review": "MIT covers code and documents, but corpus source texts are not covered. The catalog gives pinned source links and file hashes instead of republishing upstream text.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "2026-11-10 trial on a public homepage post copy: review mode checker and rewrite mode (one-page prompt + check_all) ran; check_all PASS. Repository acceptance tests were not run.",
+          "history": [
+            {
+              "id": "direct-slop-rewrite",
+              "name": "slop-rewrite",
+              "action": "install",
+              "version": "b6d3011",
+              "date": "2026-11-10",
+              "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "the local entry folder for this skill",
+            "owned_links": "only the Claude link pointing to that entry folder",
+            "shared_runtime": "the shared slop-rewrite repository folder is used by all three skills; remove it only when removing the whole bundle, after moving taste/ out",
+            "user_outputs": "retain taste/ and .taste.* / .taste-notes.md files next to user documents",
+            "recovery": "restore manifest backup; reinstall the pinned commit"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-slop-rewrite",
+          "name": "slop-rewrite",
+          "action": "install",
+          "version": "b6d3011",
+          "date": "2026-11-10",
+          "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "byungjunjang/slop-rewrite 저장소",
+          "url": "https://github.com/byungjunjang/slop-rewrite",
+          "purpose": "원본 지침·검사기·문체 가이드·라이선스 확인",
+          "type": "official"
+        },
+        {
+          "title": "slop-rewrite 공개 사이트",
+          "url": "https://slop-rewrite.vercel.app/",
+          "purpose": "윤문 방식과 전후 사례 설명",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "direct-styleguide-builder",
+      "name": "styleguide-builder",
+      "title": "내 문체 가이드 만들기",
+      "category": "기록·문서",
+      "summary": "한 저자의 블로그나 로컬 Markdown 글 다섯 편 이상을 모아 14개 절 구조의 문체 가이드와 검사 키트를 만듭니다. 숫자는 스크립트가 세고, 만든 가이드는 slop-rewrite 윤문의 선택지로 등록됩니다.",
+      "example": "styleguide-builder로 내 블로그 글 폴더에서 문체 가이드 만들어줘.",
+      "result": "styleguides/<이름>/ 가이드라인 문서·통계·검사 키트",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "byungjunjang/slop-rewrite",
+      "created": "2026-09-14",
+      "modified": "2026-11-08T20:49:02+09:00",
+      "installed_at": "2026-11-09T22:12:49.541803+00:00",
+      "saved_at": "2026-11-09T22:12:49.541803+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "한 저자의 한국어 글 코퍼스(블로그 사이트맵/RSS/URL 목록/로컬 .md 폴더)에서 14개 절 고정 구조의 「글쓰기 문체 가이드라인」과 검사 키트(corpus·stats·targets.json·check_style)를 재현 가능하게 만드는 스킬. 숫자는 스크립트만 쓰고, 에이전트는 정성 워크시트만 채우며, 완성본은 재렌더 바이트 동일성으로 검증한다. Use when the user says \"문체 가이드라인 만들어\", \"이 블로그 문체 분석해서 가이드라인\", \"저자 문체 프로파일\", \"문체 키트\", \"check_style 만들어\", \"author style guide\", \"style guideline from corpus\", \"/styleguide-builder\", or wants an agent-usable writing-style spec for one author. Also for \"코퍼스 갱신\", \"가이드라인 다시 만들어\", \"문체 가이드 버전 올려\" on an existing styleguides/<slug>/. Not for 보고서·개조식 문서(별도 키트), not for checking a single draft (check_style 직접 실행).",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-styleguide-builder",
+          "version": "b6d3011",
+          "license": "MIT, Copyright (c) 2026 Byungjun Jang (repository root LICENSE). styleguides/*/corpus/ 원문과 예문은 MIT 범위 밖이며 권리는 원저작자에게 있다.",
+          "license_url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/byungjunjang/slop-rewrite",
+            "installed_upstream_commit": "b6d301120cfa0ceec90b80907f6110995dcc7395",
+            "skill_path": ".claude/skills/styleguide-builder",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.claude/skills/styleguide-builder/SKILL.md",
+            "bundle_version": "b6d3011"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "shared_repository_byte_identical": true,
+            "shared_repository_files": 264,
+            "companion_files": [
+              "LICENSE"
+            ],
+            "note": "The full repository tree (264 files) is kept byte-identical in one shared folder because the three skills share principles/, styleguides/, taste/ and the Python checkers. The installed SKILL.md is a short locally authored entry file (the README \"use from other projects\" pattern) that points to the upstream body and adds local priority rules. The files listed here are the upstream body files."
+          },
+          "bundle": {
+            "id": "slop-rewrite-skills",
+            "skill_count": 3,
+            "skill_names": [
+              "slop-rewrite",
+              "styleguide-builder",
+              "taste-builder"
+            ]
+          },
+          "files": [
+            {
+              "path": ".claude/skills/styleguide-builder/SKILL.md",
+              "bytes": 12620,
+              "sha256": "1660a23eeb74e5b8463f125d9c7bc254be478eea999792696a686d16077554fc",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.claude/skills/styleguide-builder/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": ".agents/skills/styleguide-builder/SKILL.md",
+              "bytes": 2303,
+              "sha256": "1db7fa021378bf54aa130aa4a54288affdba52eeff9a19b652fc687947a04d0b",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.agents/skills/styleguide-builder/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1070,
+              "sha256": "b9b19ac48553063dd77ac9b21c73680cf058d8e35c9d5ba98053743283966df6",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/LICENSE",
+              "origin": "upstream shared repository (LICENSE also copied into the local entry folder)"
+            }
+          ],
+          "dependency_audit": "Python 3 standard library for the rewrite and review checkers. styleguide-builder blog collection needs beautifulsoup4 and lxml (not installed by this task; already available in the current Python 3 environment). Rewrite and review modes start one sub-agent per run.",
+          "redistribution_review": "MIT covers code and documents, but corpus source texts are not covered. The catalog gives pinned source links and file hashes instead of republishing upstream text.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "Installed and visible to Claude Code; not run yet.",
+          "history": [
+            {
+              "id": "direct-styleguide-builder",
+              "name": "styleguide-builder",
+              "action": "install",
+              "version": "b6d3011",
+              "date": "2026-11-10",
+              "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "the local entry folder for this skill",
+            "owned_links": "only the Claude link pointing to that entry folder",
+            "shared_runtime": "the shared slop-rewrite repository folder is used by all three skills; remove it only when removing the whole bundle, after moving taste/ out",
+            "user_outputs": "retain taste/ and .taste.* / .taste-notes.md files next to user documents",
+            "recovery": "restore manifest backup; reinstall the pinned commit"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-styleguide-builder",
+          "name": "styleguide-builder",
+          "action": "install",
+          "version": "b6d3011",
+          "date": "2026-11-10",
+          "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "byungjunjang/slop-rewrite 저장소",
+          "url": "https://github.com/byungjunjang/slop-rewrite",
+          "purpose": "원본 지침·검사기·문체 가이드·라이선스 확인",
+          "type": "official"
+        },
+        {
+          "title": "slop-rewrite 공개 사이트",
+          "url": "https://slop-rewrite.vercel.app/",
+          "purpose": "윤문 방식과 전후 사례 설명",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "direct-taste-builder",
+      "name": "taste-builder",
+      "title": "글쓰기 취향 쌓기",
+      "category": "기록·문서",
+      "summary": "결과물에 단 「내가 쓴다면 이렇게 쓴다」 코멘트나 대화에서 말한 취향을 케이스로 쌓고, 같은 방향의 케이스를 취향 규칙으로 정리합니다. 정리한 취향 문서는 다음 slop-rewrite 윤문 지시에 들어갑니다.",
+      "example": "taste-builder로 이 표현은 다음부터 쓰지 않도록 취향으로 기록해줘.",
+      "result": "taste/writing-taste.md 취향 문서와 케이스 원장(비공개)",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "byungjunjang/slop-rewrite",
+      "created": "2026-09-14",
+      "modified": "2026-11-08T20:49:02+09:00",
+      "installed_at": "2026-11-09T22:12:49.541803+00:00",
+      "saved_at": "2026-11-09T22:12:49.541803+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "산출물을 코멘트용 claude.ai 아티팩트로 발행하고, 사용자가 「내가 쓴다면 이렇게 쓴다」고 단 코멘트나 대화에서 말한 취향을 케이스 원장에 쌓아 그 사람의 취향 문서(taste/writing-taste.md)를 증류한다. 취향을 적용해 글을 고치는 일은 slop-rewrite 스킬이 한다. 산출물을 코멘트 달 수 있게 올려 달라는 요청, 아티팩트 코멘트나 대화에서 말한 글쓰기 취향을 기록·반영해 달라는 요청(「다음부터 이렇게 써줘」 같은 말 포함), 취향 문서를 만들거나 갱신해 달라는 요청에 쓴다. 예 · \"코멘트 달 수 있게 올려줘\", \"취향으로 기록해줘\", \"/taste-builder\".",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-taste-builder",
+          "version": "b6d3011",
+          "license": "MIT, Copyright (c) 2026 Byungjun Jang (repository root LICENSE). styleguides/*/corpus/ 원문과 예문은 MIT 범위 밖이며 권리는 원저작자에게 있다.",
+          "license_url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/byungjunjang/slop-rewrite",
+            "installed_upstream_commit": "b6d301120cfa0ceec90b80907f6110995dcc7395",
+            "skill_path": ".claude/skills/taste-builder",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.claude/skills/taste-builder/SKILL.md",
+            "bundle_version": "b6d3011"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "shared_repository_byte_identical": true,
+            "shared_repository_files": 264,
+            "companion_files": [
+              "LICENSE"
+            ],
+            "note": "The full repository tree (264 files) is kept byte-identical in one shared folder because the three skills share principles/, styleguides/, taste/ and the Python checkers. The installed SKILL.md is a short locally authored entry file (the README \"use from other projects\" pattern) that points to the upstream body and adds local priority rules. The files listed here are the upstream body files."
+          },
+          "bundle": {
+            "id": "slop-rewrite-skills",
+            "skill_count": 3,
+            "skill_names": [
+              "slop-rewrite",
+              "styleguide-builder",
+              "taste-builder"
+            ]
+          },
+          "files": [
+            {
+              "path": ".claude/skills/taste-builder/SKILL.md",
+              "bytes": 9191,
+              "sha256": "e7225d79f2e3345f9d17662f7d606d43f42a07146da99810d080aff9f8c24350",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.claude/skills/taste-builder/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": ".agents/skills/taste-builder/SKILL.md",
+              "bytes": 2856,
+              "sha256": "37b7923349412722dbbfc610f3ed95476895eee5b101ff5bad4576a562a1b838",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/.agents/skills/taste-builder/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1070,
+              "sha256": "b9b19ac48553063dd77ac9b21c73680cf058d8e35c9d5ba98053743283966df6",
+              "url": "https://github.com/byungjunjang/slop-rewrite/blob/b6d301120cfa0ceec90b80907f6110995dcc7395/LICENSE",
+              "origin": "upstream shared repository (LICENSE also copied into the local entry folder)"
+            }
+          ],
+          "dependency_audit": "Python 3 standard library for the rewrite and review checkers. styleguide-builder blog collection needs beautifulsoup4 and lxml (not installed by this task; already available in the current Python 3 environment). Rewrite and review modes start one sub-agent per run.",
+          "redistribution_review": "MIT covers code and documents, but corpus source texts are not covered. The catalog gives pinned source links and file hashes instead of republishing upstream text.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "Installed and visible to Claude Code; not run yet.",
+          "history": [
+            {
+              "id": "direct-taste-builder",
+              "name": "taste-builder",
+              "action": "install",
+              "version": "b6d3011",
+              "date": "2026-11-10",
+              "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "the local entry folder for this skill",
+            "owned_links": "only the Claude link pointing to that entry folder",
+            "shared_runtime": "the shared slop-rewrite repository folder is used by all three skills; remove it only when removing the whole bundle, after moving taste/ out",
+            "user_outputs": "retain taste/ and .taste.* / .taste-notes.md files next to user documents",
+            "recovery": "restore manifest backup; reinstall the pinned commit"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-taste-builder",
+          "name": "taste-builder",
+          "action": "install",
+          "version": "b6d3011",
+          "date": "2026-11-10",
+          "summary": "byungjunjang/slop-rewrite 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 Codex 진입 스킬과 Claude 연결을 만들었다. 진입 스킬에 이 환경의 우선 규칙(사용자 지시·원본 보존·기밀 문서 외부 발행 금지)을 더했다. 의존 패키지 설치와 저장소 테스트는 하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "byungjunjang/slop-rewrite 저장소",
+          "url": "https://github.com/byungjunjang/slop-rewrite",
+          "purpose": "원본 지침·검사기·문체 가이드·라이선스 확인",
+          "type": "official"
+        },
+        {
+          "title": "slop-rewrite 공개 사이트",
+          "url": "https://slop-rewrite.vercel.app/",
+          "purpose": "윤문 방식과 전후 사례 설명",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "claude-anthropic-skills-docx",
+      "name": "docx",
+      "title": "Word 문서 작성·편집",
+      "category": "기록·문서",
+      "summary": "Word(.docx) 문서를 새로 만들거나 기존 문서를 읽고 고칩니다. 변경 내용 추적(수정 표시)·메모·서식·표·목차를 다루고, 기존 문서를 서식 원본으로 쓸 수 있습니다.",
+      "example": "이 회의 내용을 Word 문서로 만들어줘. 제목·표·목차를 넣어줘.",
+      "result": ".docx 문서(필요 시 변경 내용 추적·메모 포함)",
+      "platforms": [
+        "Claude Code"
+      ],
+      "scope": "plugin",
+      "origin": "docx@anthropic-skills (claude.ai 동기화)",
+      "modified": "2026-11-06T23:00:36.135606Z",
+      "saved_at": "2026-11-06T23:00:36.135606Z",
+      "manual": false,
+      "rank": 250,
+      "package": null,
+      "original": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word Documents, such as 'Word doc', 'word document', '.docx', '.dotx', 'microsoft doc'. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a deliverable as a Word or .docx file (to download, email or print), use this skill. However, if they ask for a document, page, report, memo, or notes WITHOUT naming a file format and the session offers Claude's own dedicated document or page skill or connector, use that instead, even if they will email or print it. Do NOT use for PDFs, spreadsheets, Google Docs, or coding unrelated to document generation.",
+      "history": [
+        {
+          "id": "claude-anthropic-skills-docx",
+          "name": "docx",
+          "action": "register",
+          "version": "2026-11-06",
+          "date": "2026-11-11",
+          "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "anthropics/skills · docx",
+          "url": "https://github.com/anthropics/skills/tree/2c5958ecac7cee2b583967a2c4981d0f4a75c579/skills/docx",
+          "purpose": "공개 원본과 라이선스(Apache 2.0) 확인. Claude 동기화본과 일부 파일이 다를 수 있음",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "claude-anthropic-skills-xlsx",
+      "name": "xlsx",
+      "title": "엑셀 작성·분석",
+      "category": "기록·문서",
+      "summary": "엑셀(.xlsx·.csv) 파일을 열어 정리·계산·서식·차트를 다루거나 새 표를 만듭니다. 수식이 실제로 계산되는지 다시 계산해 확인하는 절차가 있습니다.",
+      "example": "이 엑셀 공정표에서 지연된 작업만 골라 새 시트로 정리해줘.",
+      "result": ".xlsx 파일(수식·서식·차트 포함)",
+      "platforms": [
+        "Claude Code"
+      ],
+      "scope": "plugin",
+      "origin": "xlsx@anthropic-skills (claude.ai 동기화)",
+      "modified": "2026-11-06T23:00:36.135606Z",
+      "saved_at": "2026-11-06T23:00:36.135606Z",
+      "manual": false,
+      "rank": 251,
+      "package": null,
+      "original": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \\\"the xlsx in my downloads\\\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "history": [
+        {
+          "id": "claude-anthropic-skills-xlsx",
+          "name": "xlsx",
+          "action": "register",
+          "version": "2026-11-06",
+          "date": "2026-11-11",
+          "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "anthropics/skills · xlsx",
+          "url": "https://github.com/anthropics/skills/tree/2c5958ecac7cee2b583967a2c4981d0f4a75c579/skills/xlsx",
+          "purpose": "공개 원본과 라이선스(Apache 2.0) 확인. Claude 동기화본과 일부 파일이 다를 수 있음",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "claude-anthropic-skills-pptx",
+      "name": "pptx",
+      "title": "PowerPoint 작성·편집",
+      "category": "기록·문서",
+      "summary": "PowerPoint(.pptx) 발표자료를 새로 만들거나 기존 자료를 읽고 고칩니다. 슬라이드 추가·정리와 미리보기 이미지로 결과를 확인합니다.",
+      "example": "이 자료로 10장짜리 PowerPoint 발표자료를 만들어줘.",
+      "result": ".pptx 발표자료와 슬라이드 미리보기",
+      "platforms": [
+        "Claude Code"
+      ],
+      "scope": "plugin",
+      "origin": "pptx@anthropic-skills (claude.ai 동기화)",
+      "modified": "2026-11-06T23:00:36.135606Z",
+      "saved_at": "2026-11-06T23:00:36.135606Z",
+      "manual": false,
+      "rank": 252,
+      "package": null,
+      "original": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as PowerPoint (.pptx) files; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email, summary, or creating a different type of slide deck); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user asks for a PowerPoint or .pptx file, or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. However, when the user asks for a deck, slides, a slide deck, or a presentation without naming a file format, default to using a dedicated slide-deck artifact type or a separate slides skill if this session offers one; otherwise, use this skill.",
+      "history": [
+        {
+          "id": "claude-anthropic-skills-pptx",
+          "name": "pptx",
+          "action": "register",
+          "version": "2026-11-06",
+          "date": "2026-11-11",
+          "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "anthropics/skills · pptx",
+          "url": "https://github.com/anthropics/skills/tree/2c5958ecac7cee2b583967a2c4981d0f4a75c579/skills/pptx",
+          "purpose": "공개 원본과 라이선스(Apache 2.0) 확인. Claude 동기화본과 일부 파일이 다를 수 있음",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "claude-anthropic-skills-pdf",
+      "name": "pdf",
+      "title": "PDF 읽기·병합·양식",
+      "category": "기록·문서",
+      "summary": "PDF에서 글자·표를 뽑고, 여러 PDF를 합치거나 나누고, 회전·워터마크·암호를 다룹니다. 입력 양식(Form) 채우기와 새 PDF 작성도 합니다.",
+      "example": "이 PDF 세 개를 하나로 합치고 3쪽만 따로 저장해줘.",
+      "result": "PDF 파일 또는 추출한 글자·표",
+      "platforms": [
+        "Claude Code"
+      ],
+      "scope": "plugin",
+      "origin": "pdf@anthropic-skills (claude.ai 동기화)",
+      "modified": "2026-11-06T23:00:36.135606Z",
+      "saved_at": "2026-11-06T23:00:36.135606Z",
+      "manual": false,
+      "rank": 253,
+      "package": null,
+      "original": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "history": [
+        {
+          "id": "claude-anthropic-skills-pdf",
+          "name": "pdf",
+          "action": "register",
+          "version": "2026-11-06",
+          "date": "2026-11-11",
+          "summary": "Claude 앱(claude.ai)이 동기화해 Claude Code에서 이미 쓰고 있던 Anthropic 공식 Office 스킬을 카탈로그에 등록했다. 새로 설치하지 않았다. Codex에는 같은 역할의 OpenAI 플러그인이 있어 설치하지 않았다."
+        }
+      ],
+      "references": [
+        {
+          "title": "anthropics/skills · pdf",
+          "url": "https://github.com/anthropics/skills/tree/2c5958ecac7cee2b583967a2c4981d0f4a75c579/skills/pdf",
+          "purpose": "공개 원본과 라이선스(Apache 2.0) 확인. Claude 동기화본과 일부 파일이 다를 수 있음",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "direct-humanizer",
+      "name": "humanizer",
+      "title": "영어 글 AI 티 지우기",
+      "category": "기록·문서",
+      "summary": "영어 글에서 AI가 자주 쓰는 26가지 표현(“X가 아니라 Y”, 한 줄 마무리, 뜸 들이기, 과장·홍보 문구 등)을 찾아 뜻은 그대로 두고 사람이 쓴 문장으로 고칩니다. 위키백과 “Signs of AI writing” 지침 기반이며 AI 탐지 우회용이 아닙니다.",
+      "example": "Codex $humanizer / Claude Code /humanizer · 이 영어 메일 초안에서 AI 티 나는 표현만 고쳐줘. 사실과 숫자는 바꾸지 마.",
+      "result": "고친 영어 문장(원본은 그대로 두고 사본으로 저장)",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "blader/humanizer",
+      "created": "2026-01-18",
+      "modified": "2026-11-19T18:53:14Z",
+      "installed_at": "2026-11-29T00:05:26.086002+00:00",
+      "saved_at": "2026-11-29T00:05:26.086002+00:00",
+      "manual": true,
+      "rank": 60,
+      "original": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-humanizer",
+          "version": "4.0.0",
+          "license": "MIT",
+          "license_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/blader/humanizer",
+            "installed_upstream_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+            "skill_path": "SKILL.md (repository root)",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md",
+            "bundle_version": "4.0.0"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "note": "Local changes: SKILL.md adds disable-model-invocation: true; agents/openai.yaml adds policy.allow_implicit_invocation: false. Automatic invocation is disabled. Use $humanizer in Codex or /humanizer in Claude Code. File hashes below are upstream."
+          },
+          "bundle": {
+            "id": "humanizer-blader-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "humanizer"
+            ]
+          },
+          "files": [
+            {
+              "path": "SKILL.md",
+              "bytes": 33628,
+              "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
+              "url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1066,
+              "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+              "url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE"
+            },
+            {
+              "path": "agents/openai.yaml",
+              "bytes": 201,
+              "sha256": "9d87ff83149a04f86a372948b8ee35fa249de20923867bbc2a49304290aad736",
+              "url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/agents/openai.yaml"
+            }
+          ],
+          "dependency_audit": "Markdown only. No runtime dependencies. The repository CI helper scripts/validate-package.py was not installed.",
+          "redistribution_review": "MIT allows redistribution; the catalog gives pinned source links and hashes instead of republishing the text.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "uninstall": {
+            "owned_skill_files": "humanizer skill directory",
+            "owned_links": "only the Claude link pointing to this Codex original",
+            "recovery": "reinstall the pinned commit and reapply the two local lines"
+          },
+          "history": [
+            {
+              "id": "direct-humanizer",
+              "name": "humanizer",
+              "action": "install",
+              "version": "4.0.0",
+              "date": "2026-11-29",
+              "summary": "blader/humanizer 고정 커밋 설치. Codex 원본과 Claude 연결. 자동 호출을 끄고 직접 호출하도록 설정. 플러그인 마켓플레이스·npx 설치는 쓰지 않음."
+            }
+          ]
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-humanizer",
+          "name": "humanizer",
+          "action": "install",
+          "version": "4.0.0",
+          "date": "2026-11-29",
+          "summary": "blader/humanizer 고정 커밋 설치. Codex 원본과 Claude 연결. 자동 호출을 끄고 직접 호출하도록 설정. 플러그인 마켓플레이스·npx 설치는 쓰지 않음."
+        }
+      ],
+      "references": [
+        {
+          "title": "blader/humanizer 저장소",
+          "url": "https://github.com/blader/humanizer",
+          "purpose": "원본 지침·26개 패턴·라이선스 확인",
+          "type": "official"
+        },
+        {
+          "title": "Wikipedia: Signs of AI writing",
+          "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+          "purpose": "패턴 목록의 근거 문서",
+          "type": "reference"
+        }
+      ]
+    },
+    {
+      "id": "direct-humanizer-aboudjem",
+      "name": "humanizer-aboudjem",
+      "title": "AI 티 점수·다섯 가지 말투로 고쳐 쓰기",
+      "category": "기록·문서",
+      "summary": "글에서 AI 글쓰기 패턴 55개를 찾아 선택한 경우 0~100점으로 보여 주고, 캐주얼·전문·기술·따뜻함·직설 다섯 가지 말투 중 하나로 다시 씁니다. 탐지만 하거나 Markdown 파일을 직접 고치는 모드도 있습니다. 영어 중심이며 중국어 보조 패턴이 있습니다.",
+      "example": "Codex $humanizer-aboudjem / Claude Code /humanizer-aboudjem · \"this paragraph\" --mode detect --score",
+      "result": "AI 티 점수와 걸린 패턴 목록, 또는 선택한 말투로 고친 글",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "Aboudjem/humanizer-skill",
+      "created": "2026-03-06",
+      "modified": "2026-11-17T22:19:23Z",
+      "installed_at": "2026-11-29T00:05:26.086002+00:00",
+      "saved_at": "2026-11-29T00:05:26.086002+00:00",
+      "manual": true,
+      "rank": 60,
+      "original": "Detects 55 AI writing patterns and rewrites text in five voice profiles so it reads like a specific human wrote it, with an optional 0-100 AI-tell score. Use when text sounds AI-generated or like a chatbot, when preparing a blog post, README, or LinkedIn post for publication, when auditing prose for AI tells, or when editing a Markdown file in place.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-humanizer-aboudjem",
+          "version": "ae6ce56",
+          "license": "MIT",
+          "license_url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/Aboudjem/humanizer-skill",
+            "installed_upstream_commit": "ae6ce56474cd68d1eb130f1a4c9984a7befcafc2",
+            "skill_path": "skills/humanizer",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/SKILL.md",
+            "bundle_version": "ae6ce56"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "note": "Upstream skill name is 'humanizer', which clashes with blader/humanizer, so the local name is humanizer-aboudjem. SKILL.md also adds disable-model-invocation: true, and a local agents/openai.yaml sets allow_implicit_invocation: false. Other files are byte-identical. File hashes below are upstream."
+          },
+          "bundle": {
+            "id": "humanizer-aboudjem-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "humanizer-aboudjem"
+            ]
+          },
+          "files": [
+            {
+              "path": "skills/humanizer/SKILL.md",
+              "bytes": 39059,
+              "sha256": "3ef16f1ed803ca8e07ec79aa4bf0344bc1d8eac8446bcd5db0229b716920cc78",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/SKILL.md"
+            },
+            {
+              "path": "skills/humanizer/README.md",
+              "bytes": 4096,
+              "sha256": "7639358b4443f53d93a944df5177df4a3ffa80646d8c799b0e0888bfeaf0876c",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/README.md"
+            },
+            {
+              "path": "skills/humanizer/references/patterns.md",
+              "bytes": 25884,
+              "sha256": "62bf554f7edbf4d2fd95b6c6cde6509e4536de5cee55f5cb4c2b09a0b26c7156",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/references/patterns.md"
+            },
+            {
+              "path": "skills/humanizer/references/patterns.zh.md",
+              "bytes": 14918,
+              "sha256": "0d8812e0a60b93c46b1615b35b5b7a2d0c61ab6fa1f756fc48b489db6390d5ce",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/references/patterns.zh.md"
+            },
+            {
+              "path": "skills/humanizer/references/always-on-templates.md",
+              "bytes": 2996,
+              "sha256": "549a763cf9fb13bcf761f1a460152d1af254ccce7fe7aaa0d95c5238c045f949",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/references/always-on-templates.md"
+            },
+            {
+              "path": "skills/humanizer/evals/evals.json",
+              "bytes": 3250,
+              "sha256": "655b9823fc4afa08d64f8ae7306733efd5ae72c75130cc6f3b2906f36853d42a",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/skills/humanizer/evals/evals.json"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1071,
+              "sha256": "192fce177e861e3b0e6888edbd74fcd42b6e05da542d55c62f1cf8070af81528",
+              "url": "https://github.com/Aboudjem/humanizer-skill/blob/ae6ce56474cd68d1eb130f1a4c9984a7befcafc2/LICENSE",
+              "origin": "repository root LICENSE copied into the skill folder"
+            }
+          ],
+          "dependency_audit": "Markdown only. No runtime dependencies and no network calls per upstream. The repository CLI, docs site and landing page were not installed.",
+          "redistribution_review": "MIT allows redistribution; the catalog gives pinned source links and hashes instead of republishing the text.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "uninstall": {
+            "owned_skill_files": "humanizer-aboudjem skill directory",
+            "owned_links": "only the Claude link pointing to this Codex original",
+            "recovery": "reinstall the pinned commit, rename and reapply the local lines"
+          },
+          "history": [
+            {
+              "id": "direct-humanizer-aboudjem",
+              "name": "humanizer-aboudjem",
+              "action": "install",
+              "version": "ae6ce56",
+              "date": "2026-11-29",
+              "summary": "Aboudjem/humanizer-skill 고정 커밋의 skills/humanizer 설치. 이름 충돌로 humanizer-aboudjem으로 변경. 직접 입력할 때만 실행."
+            }
+          ]
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-humanizer-aboudjem",
+          "name": "humanizer-aboudjem",
+          "action": "install",
+          "version": "ae6ce56",
+          "date": "2026-11-29",
+          "summary": "Aboudjem/humanizer-skill 고정 커밋의 skills/humanizer 설치. 이름 충돌로 humanizer-aboudjem으로 변경. 직접 입력할 때만 실행."
+        }
+      ],
+      "references": [
+        {
+          "title": "Aboudjem/humanizer-skill 저장소",
+          "url": "https://github.com/Aboudjem/humanizer-skill",
+          "purpose": "원본 지침·55개 패턴·라이선스 확인",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "direct-patina",
+      "name": "patina",
+      "title": "한국어·영·중·일 AI 티 지우기(의미 검증)",
+      "category": "기록·문서",
+      "summary": "한국어·영어·중국어·일본어 글에 AI 글쓰기 패턴 189개를 적용합니다. 이 중 언어별 9개는 점수 산정에만 씁니다. 수정안은 주장·숫자·긍부정·인과의 보존 여부를 검사합니다. 문서 종류·말투·격식을 지정할 수 있습니다. 이 설치본의 기본 백엔드는 로그인된 Codex입니다.",
+      "example": "Codex $patina / Claude Code /patina · --lang ko 이 공지문 초안 AI 티 점검만 해줘(--audit).",
+      "result": "검증을 통과한 고친 글 사본과 실행 영수증, 또는 패턴 탐지 보고서(JSON)",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "devswha/patina",
+      "created": "2026-02-24",
+      "modified": "2026-09-29T19:02:21Z",
+      "installed_at": "2026-11-29T00:05:26.086002+00:00",
+      "saved_at": "2026-11-29T00:05:26.086002+00:00",
+      "manual": true,
+      "rank": 60,
+      "original": "Detect and rewrite AI writing patterns in Korean, English, Chinese, and Japanese text so it reads as if a human wrote it. Meaning-preservation (MPS) verified.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-patina",
+          "version": "9.1.0",
+          "license": "MIT",
+          "license_url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/devswha/patina",
+            "installed_upstream_commit": "9ad44bcf45c675914c254c1839eaf4d3acf49f7e",
+            "skill_path": "SKILL.md (repository root)",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/SKILL.md",
+            "bundle_version": "9.1.0"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "shared_repository_byte_identical": true,
+            "shared_repository_files": 1210,
+            "companion_files": [
+              "LICENSE"
+            ],
+            "note": "The full repository tree is kept byte-identical in one shared folder because the skill runs the bundled Node CLI. The installed SKILL.md is a short locally authored entry file that points to the upstream body and adds local rules: codex-cli backend, no web playground or Hosted API for work text, no overwriting the source, manual invocation only."
+          },
+          "bundle": {
+            "id": "patina-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "patina"
+            ]
+          },
+          "files": [
+            {
+              "path": "SKILL.md",
+              "bytes": 54010,
+              "sha256": "b6bc7705864011fe69b01b11be978505d4ab0e93b41b5ab988250de03a9e3ab2",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/SKILL.md",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1064,
+              "sha256": "558dbc06a12e4c33f5e042985713f286fce6897c68599ee0fe68e5de4c824df2",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/LICENSE",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "NOTICE",
+              "bytes": 857,
+              "sha256": "1d7fc38705c71440b037a3b73ee1d21c9b2877ca5050f9cd9600aa81421571c2",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/NOTICE",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": ".patina.default.yaml",
+              "bytes": 7522,
+              "sha256": "b75a64f87c100fbb07b1834ecf206ec5587ee1cda0aa7bb608ca9d7c4546dc8c",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/.patina.default.yaml",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "bin/patina-skill.js",
+              "bytes": 18241,
+              "sha256": "0051ac8619c098f5db2d048c93970cf70063d1a0ec9c1d9854db559125c3269b",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/bin/patina-skill.js",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "bin/patina.js",
+              "bytes": 288,
+              "sha256": "a1f173dd20789f69e1741f625e8c980ffd9f58ac79dfd368b954d8220d216283",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/bin/patina.js",
+              "origin": "upstream shared repository"
+            },
+            {
+              "path": "package.json",
+              "bytes": 7017,
+              "sha256": "fdaaaaf910704260e1df6a866a7e219065f88b4bebd9471d65125301aa79d304",
+              "url": "https://github.com/devswha/patina/blob/9ad44bcf45c675914c254c1839eaf4d3acf49f7e/package.json",
+              "origin": "upstream shared repository"
+            }
+          ],
+          "dependency_audit": "Node 18.1 or later. npm ci --omit=dev installed js-yaml and argparse in the shared folder. The default HTTP backend needs an OpenAI API key, which is not configured; the entry skill uses the logged-in Codex CLI backend, so text goes to OpenAI under the same terms as Codex use.",
+          "redistribution_review": "MIT allows redistribution; the catalog gives pinned source links and hashes instead of republishing 1,210 files.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "2026-11-29: patina --version reported 9.1.0 and an offline deterministic score ran on a Korean sample. Rewrite through the codex-cli backend and repository tests were not run.",
+          "uninstall": {
+            "owned_skill_files": "patina entry skill directory",
+            "owned_links": "only the Claude link pointing to this Codex original",
+            "shared_runtime": "shared repository folder with its node_modules",
+            "recovery": "reinstall the pinned commit and npm ci --omit=dev"
+          },
+          "history": [
+            {
+              "id": "direct-patina",
+              "name": "patina",
+              "action": "install",
+              "version": "9.1.0",
+              "date": "2026-11-29",
+              "summary": "devswha/patina v9.1.0 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 진입 스킬·Claude 연결 작성. 직접 입력할 때만 실행, codex-cli 백엔드 사용. upstream install.sh·플러그인 설치는 쓰지 않음."
+            }
+          ]
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-patina",
+          "name": "patina",
+          "action": "install",
+          "version": "9.1.0",
+          "date": "2026-11-29",
+          "summary": "devswha/patina v9.1.0 고정 커밋 설치. 저장소 전체를 공유 원본 한 곳에 두고 진입 스킬·Claude 연결 작성. 직접 입력할 때만 실행, codex-cli 백엔드 사용. upstream install.sh·플러그인 설치는 쓰지 않음."
+        }
+      ],
+      "references": [
+        {
+          "title": "devswha/patina 저장소",
+          "url": "https://github.com/devswha/patina",
+          "purpose": "원본 지침·패턴·CLI·라이선스 확인",
           "type": "official"
         }
       ]
