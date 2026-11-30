@@ -5,6 +5,22 @@
       "id": "direct-project-management",
       "name": "프로젝트관리",
       "action": "update",
+      "version": "2026-11-30.3",
+      "date": "2026-11-30",
+      "summary": "프로젝트 M/H 수집·집계·검증 절차를 통합했습니다."
+    },
+    {
+      "id": "direct-manhour-collection",
+      "name": "맨아워수집",
+      "action": "remove",
+      "version": "2026-11-30",
+      "date": "2026-11-30",
+      "summary": "프로젝트관리로 통합해 공개 목록에서 제거했습니다."
+    },
+    {
+      "id": "direct-project-management",
+      "name": "프로젝트관리",
+      "action": "update",
       "version": "2026-11-30.2",
       "date": "2026-11-30",
       "summary": "공개 SKILL.md에 중복 수집 방지, 중단 처리와 업로드 이어받기 절차를 반영했습니다."
