@@ -324,6 +324,14 @@
       "version": "2026-11-30",
       "date": "2026-11-30",
       "summary": "공개용 SKILL.md 1개를 게시했습니다. 실행 스크립트는 별도 관리합니다."
+    },
+    {
+      "id": "direct-web-design-guidelines",
+      "name": "web-design-guidelines",
+      "action": "install",
+      "version": "1.1.0",
+      "date": "2026-12-01",
+      "summary": "웹 화면 코드 검토용 스킬 설치. Codex 원본을 Claude와 공유 연결했습니다. 검토 시 Markdown 두 파일의 고정 규칙을 사용합니다."
     }
   ]
 }

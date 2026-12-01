@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "entries": [
     {
       "id": "direct-ask-matt",
@@ -11689,6 +11689,120 @@
           "version": "2026-11-30.3",
           "date": "2026-11-30",
           "summary": "프로젝트 M/H 수집·집계·검증 절차를 통합했습니다."
+        }
+      ]
+    },
+    {
+      "id": "direct-web-design-guidelines",
+      "name": "web-design-guidelines",
+      "title": "웹 화면 규칙 점검",
+      "category": "설계·시각화",
+      "summary": "Vercel 웹 인터페이스 규칙 17개 분류로 UI 코드를 점검합니다. 접근성, 키보드 포커스, 폼, 애니메이션, 다크 모드, 다국어 등을 확인하고 지적을 파일과 줄 번호로 표시합니다.",
+      "example": "web-design-guidelines로 dashboard/index.html을 점검해줘.",
+      "result": "파일별 「파일:줄 - 문제」 목록, 통과 파일은 ✓ pass",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "vercel-labs/agent-skills",
+      "created": "2026-01-14",
+      "modified": "2026-11-09T15:58:21Z",
+      "installed_at": "2026-12-01T06:26:57.404598+00:00",
+      "saved_at": "2026-12-01T06:26:57.404598+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-web-design-guidelines",
+          "version": "1.1.0",
+          "license": "MIT (vercel-labs/agent-skills README License section; repository has no LICENSE file). Bundled rules: vercel-labs/web-interface-guidelines (MIT)",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/vercel-labs/agent-skills",
+            "installed_upstream_commit": "53b6e3ddf96b3fa83af97b1783ed805b582ad3a7",
+            "skill_path": "skills/web-design-guidelines",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/vercel-labs/agent-skills/blob/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/skills/web-design-guidelines/SKILL.md",
+            "bundle_version": "1.1.0",
+            "rules_source": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+            "rules_sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+            "rules_license_url": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/LICENSE"
+          },
+          "installed_copy": {
+            "local_policy_overrides": false,
+            "upstream_byte_identical": true
+          },
+          "bundle": {
+            "id": "web-design-guidelines-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "web-design-guidelines"
+            ]
+          },
+          "files": [
+            {
+              "path": "SKILL.md",
+              "bytes": 2077,
+              "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+              "url": "https://github.com/vercel-labs/agent-skills/blob/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/skills/web-design-guidelines/SKILL.md"
+            },
+            {
+              "path": "references/command.md",
+              "bytes": 8055,
+              "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+              "url": "https://github.com/vercel-labs/agent-skills/blob/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/skills/web-design-guidelines/references/command.md"
+            }
+          ],
+          "dependency_audit": "Markdown 파일 2개(SKILL.md와 고정 규칙 references/command.md). 일반 검토는 묶인 규칙을 읽으며 네트워크에서 규칙을 받지 않습니다. 업스트림 ZIP은 설치하지 않았습니다.",
+          "redistribution_review": "MIT allows redistribution; the catalog provides pinned source links and file metadata.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "history": [
+            {
+              "id": "direct-web-design-guidelines",
+              "name": "web-design-guidelines",
+              "action": "install",
+              "version": "1.1.0",
+              "date": "2026-12-01",
+              "summary": "웹 화면 코드 검토용 스킬 설치. Codex 원본을 Claude와 공유 연결했습니다. 검토 시 Markdown 두 파일의 고정 규칙을 사용합니다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "web-design-guidelines skill directory files in this manifest",
+            "owned_links": "only the Claude link pointing to this Codex original",
+            "shared_runtime": "none",
+            "user_outputs": "retain review reports",
+            "recovery": "back up owned skill and link; reinstall the pinned commit"
+          },
+          "license_url": "https://github.com/vercel-labs/agent-skills/blob/53b6e3ddf96b3fa83af97b1783ed805b582ad3a7/README.md#license"
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-web-design-guidelines",
+          "name": "web-design-guidelines",
+          "action": "install",
+          "version": "1.1.0",
+          "date": "2026-12-01",
+          "summary": "웹 화면 코드 검토용 스킬 설치. Codex 원본을 Claude와 공유 연결했습니다. 검토 시 Markdown 두 파일의 고정 규칙을 사용합니다."
+        }
+      ],
+      "references": [
+        {
+          "title": "vercel-labs/agent-skills 저장소",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "purpose": "스킬 원본·README·라이선스 확인",
+          "type": "official"
+        },
+        {
+          "title": "Vercel Web Interface Guidelines",
+          "url": "https://github.com/vercel-labs/web-interface-guidelines",
+          "purpose": "점검 규칙 원문 확인",
+          "type": "official"
         }
       ]
     }
