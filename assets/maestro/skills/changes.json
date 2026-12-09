@@ -332,6 +332,14 @@
       "version": "1.1.0",
       "date": "2026-12-01",
       "summary": "웹 화면 코드 검토용 스킬 설치. Codex 원본을 Claude와 공유 연결했습니다. 검토 시 Markdown 두 파일의 고정 규칙을 사용합니다."
+    },
+    {
+      "id": "direct-nano-banana-parallax",
+      "name": "nano-banana-parallax",
+      "action": "install",
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "summary": "google-gemini/demolab 고정 커밋의 2.5D 스크롤 패럴랙스 웹페이지 스킬 설치. Codex 원본과 Claude 공유 연결. 스크립트 의존성과 검사용 Chromium 설치. 플러그인 설치는 쓰지 않음. 그림 생성에는 Gemini API 키가 필요함."
     }
   ]
 }
