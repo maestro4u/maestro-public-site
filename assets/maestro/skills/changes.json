@@ -340,6 +340,14 @@
       "version": "1.0.0",
       "date": "2026-12-10",
       "summary": "google-gemini/demolab 고정 커밋의 2.5D 스크롤 패럴랙스 웹페이지 스킬 설치. Codex 원본과 Claude 공유 연결. 스크립트 의존성과 검사용 Chromium 설치. 플러그인 설치는 쓰지 않음. 그림 생성에는 Gemini API 키가 필요함."
+    },
+    {
+      "id": "humanize-korean",
+      "name": "humanize-korean",
+      "action": "install",
+      "version": "2.5.4",
+      "date": "2026-12-11",
+      "summary": "고정 커밋의 한국어 윤문 스킬을 설치했습니다. Codex 원본과 Claude Code 연결을 사용하며, 사용자 직접 호출만 허용합니다."
     }
   ]
 }

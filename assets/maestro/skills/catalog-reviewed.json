@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "entries": [
     {
       "id": "direct-ask-matt",
@@ -11702,6 +11702,283 @@
           "url": "https://github.com/google-gemini/demolab",
           "purpose": "스킬 원본·스크립트·라이선스 확인",
           "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "humanize-korean",
+      "name": "humanize-korean",
+      "title": "한국어 글 진단·윤문·검증",
+      "category": "기록·문서",
+      "summary": "한국어 글의 번역투와 반복 표현을 찾고, 원문의 사실·수치·문체를 보존하면서 필요한 문장만 다듬습니다. Codex에서는 $humanize-korean, Claude Code에서는 /humanize-korean으로 호출합니다.",
+      "example": "$humanize-korean 아래 초안에서 번역투와 반복 표현을 찾아 다듬어줘. 날짜와 수치는 그대로 두고 바꾼 부분을 알려줘.",
+      "result": "진단 결과와 윤문한 한국어 원고",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "epoko77-ai/im-not-ai",
+      "modified": "2026-12-11T08:55:53+09:00",
+      "installed_at": "2026-12-10T23:56:09.873854+00:00",
+      "saved_at": "2026-12-10T23:56:09.873854+00:00",
+      "manual": false,
+      "rank": 60,
+      "original": "한국어 글에서 AI 문체의 특징을 진단하고 필요한 구간을 윤문합니다.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "humanize-korean",
+          "version": "2.5.4",
+          "license": "MIT",
+          "license_url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/epoko77-ai/im-not-ai",
+            "installed_upstream_commit": "06e8c3d63007343b04bc2640420b551dce3d27c0",
+            "skill_path": "codex/skills/humanize-korean",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/codex/skills/humanize-korean/SKILL.md",
+            "bundle_version": "2.5.4"
+          },
+          "installed_copy": {
+            "local_policy_overrides": true,
+            "upstream_byte_identical": false,
+            "note": "직접 호출 전용으로 SKILL.md와 agents/openai.yaml의 실행 정책을 수정했습니다. 파일 링크와 해시는 고정 커밋의 원본 기준입니다."
+          },
+          "bundle": {
+            "id": "im-not-ai-humanize-korean",
+            "skill_count": 1,
+            "skill_names": [
+              "humanize-korean"
+            ]
+          },
+          "files": [
+            {
+              "path": "LICENSE",
+              "bytes": 1067,
+              "sha256": "4cc7e8c439fe42f09d98457599c129ea6df9e5d0e622750d75952b441a38343f",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/LICENSE"
+            },
+            {
+              "path": "SKILL.md",
+              "bytes": 10042,
+              "sha256": "424b7cbd34b682bd44ce0bc2b801977959304de4101d4029426005a393823a4b",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/codex/skills/humanize-korean/SKILL.md"
+            },
+            {
+              "path": "references/ai-tell-taxonomy.md",
+              "bytes": 140958,
+              "sha256": "6456fcea0d594e3bb55cb1ff001ae2ce78b720e90cda87bceaa54a33babaf631",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/ai-tell-taxonomy.md"
+            },
+            {
+              "path": "references/baseline.json",
+              "bytes": 8680,
+              "sha256": "6b64904daa27c3f759f39a664bf8e7e6c2ea1f9dcacd6d457e97b10f60f43dc5",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/baseline.json"
+            },
+            {
+              "path": "references/baseline_v2.json",
+              "bytes": 13487,
+              "sha256": "b5f1725bd02fb4cc40eece68c5b8f1d7c7655775743196d8fd0bc5978f2ed916",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/baseline_v2.json"
+            },
+            {
+              "path": "references/design-notes.md",
+              "bytes": 15402,
+              "sha256": "a3005092c0df999448ecc80eef0cce6a35b8547c3845670057744925afdf5119",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/design-notes.md"
+            },
+            {
+              "path": "references/diagnosis-rules.md",
+              "bytes": 17515,
+              "sha256": "17bf64e867c16baeea1288690ef89ecc0655611d33f2cb883364bedc6f05e11a",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/diagnosis-rules.md"
+            },
+            {
+              "path": "references/empirical-validation.md",
+              "bytes": 15004,
+              "sha256": "9c6c43a7de27b6ea6f3c3789e7c39e78009a2a1e93c891858f8d5942c7043216",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/empirical-validation.md"
+            },
+            {
+              "path": "references/lexicon.json",
+              "bytes": 401809,
+              "sha256": "e39467b4bc9b94d490e0acfc267c9c343bf9e0d39d8af7a915f6f1e041da5aae",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/lexicon.json"
+            },
+            {
+              "path": "references/metrics.py",
+              "bytes": 16864,
+              "sha256": "4b12b3fcabb48c9d92ec8a051954650750e0199b6e6821ee0b2686575644ebe8",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/metrics.py"
+            },
+            {
+              "path": "references/metrics_v2.py",
+              "bytes": 39125,
+              "sha256": "9a6a1e70628b26aa6cec325f68d82b4012ce4482a12c953b478beb52a52a60a8",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/metrics_v2.py"
+            },
+            {
+              "path": "references/quick-rules.footer.md",
+              "bytes": 3006,
+              "sha256": "b05d4aae57f6c2fd78ea716116ab8e93be36277f0110c9f0d5399f3115221fba",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/quick-rules.footer.md"
+            },
+            {
+              "path": "references/quick-rules.header.md",
+              "bytes": 2309,
+              "sha256": "98fe3e8e5f8910c3daced16e1b47cb0eff8ba8889c4129657c6dae5133e8167b",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/quick-rules.header.md"
+            },
+            {
+              "path": "references/quick-rules.md",
+              "bytes": 16543,
+              "sha256": "0a0287cae92231e30ee4a01c3057953c810349e4fdbfede7729d9d6a132b0407",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/quick-rules.md"
+            },
+            {
+              "path": "references/rewriting-playbook.md",
+              "bytes": 16731,
+              "sha256": "7d971030630db120dbfd83b59874b9a88f484c6dec372972f34574730e17da5f",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/rewriting-playbook.md"
+            },
+            {
+              "path": "references/scholarship.md",
+              "bytes": 35541,
+              "sha256": "e83346a5b0147a923b725295cbee6b7fa3b22020840b5eee95c35f615b182e64",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/scholarship.md"
+            },
+            {
+              "path": "references/taxonomy-candidates.md",
+              "bytes": 8496,
+              "sha256": "a05e0d67f1258fdb34afcc41e7368117530e212753320bcc0b58dd38725ebaa3",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/taxonomy-candidates.md"
+            },
+            {
+              "path": "references/web-service-spec.md",
+              "bytes": 8010,
+              "sha256": "be887c5e60b9a37e63a4aa8156ada0da4298098a51451925a3a22b9a37e25f6a",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/web-service-spec.md"
+            },
+            {
+              "path": "references/roles/diagnostician.md",
+              "bytes": 895,
+              "sha256": "71f0c634caf0319bdcd86fd268afcc8c647ffc019393ed731b8d9bd77b0e6ee5",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/roles/diagnostician.md"
+            },
+            {
+              "path": "references/roles/finalizer.md",
+              "bytes": 1588,
+              "sha256": "98cd32d6426fb4849743217b33c8a01d72210f8d2ab1cb594b53b6d35323de64",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/roles/finalizer.md"
+            },
+            {
+              "path": "references/roles/monolith.md",
+              "bytes": 1038,
+              "sha256": "d6425429df28d5fb1c0064cf343e8174d179ab41ba2997bb5b2fa410ec8407ff",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/skills/humanize-korean/references/roles/monolith.md"
+            },
+            {
+              "path": "agents/openai.yaml",
+              "bytes": 277,
+              "sha256": "1af1a6a40a9f0f28f1447f3897fee425c63b59bd0244854e4ac1c158af37d1f6",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/codex/skills/humanize-korean/agents/openai.yaml"
+            },
+            {
+              "path": "scripts/checks.py",
+              "bytes": 25995,
+              "sha256": "5cefd422c2861263b7748ae4afedf86c37d9af4c19c1046947f7bc1bace030ee",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/checks.py"
+            },
+            {
+              "path": "scripts/console.py",
+              "bytes": 2378,
+              "sha256": "88615f82f30262a1411ea61ab1ecd29c19b52a841d8fcdcc486c970ec4eb5336",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/console.py"
+            },
+            {
+              "path": "scripts/lexical_layer.py",
+              "bytes": 14127,
+              "sha256": "8dc8bf38d840ff430e5dcf8b31429ee8bad42d6eb26c25350b13cb188e0ea978",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/lexical_layer.py"
+            },
+            {
+              "path": "scripts/prepare_monolith_input.py",
+              "bytes": 46796,
+              "sha256": "9909186f04dae96f5ba83a43f051a1b21bbb175d04128545e34f1b0a7ba627d3",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/prepare_monolith_input.py"
+            },
+            {
+              "path": "scripts/reassemble_chunks.py",
+              "bytes": 7208,
+              "sha256": "e9d9ed31a910b613d37e173f54bee4f57492e4b58bf2855710eb3c640900a953",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/reassemble_chunks.py"
+            },
+            {
+              "path": "scripts/restore_modality.py",
+              "bytes": 15066,
+              "sha256": "247ec569a0a811ba569fb28b4cc0ad9853d359e6c147cfb75f4f66edc473f009",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/restore_modality.py"
+            },
+            {
+              "path": "scripts/sanitize_text.py",
+              "bytes": 11519,
+              "sha256": "5b7b93d6c5655db31bf489af835575aa12cf8149410d66f604186457ce78dabb",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/sanitize_text.py"
+            },
+            {
+              "path": "scripts/strip_injected_commas.py",
+              "bytes": 6511,
+              "sha256": "469e6da0ad3acc24d742ee4d2ec0f9d4d55bd50e6dc87dbce279b75f5854ec44",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/strip_injected_commas.py"
+            },
+            {
+              "path": "scripts/verify_change_rate.py",
+              "bytes": 4447,
+              "sha256": "262b300389afd3d9a33170886b2728cda41c934932417c8b41f91dfc886be523",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/verify_change_rate.py"
+            },
+            {
+              "path": "scripts/verify_gates.py",
+              "bytes": 23794,
+              "sha256": "8d1055b47199ff0f658d88b94e9e8f205f0b4c7faf0012b3c8f845f3860fb5dd",
+              "url": "https://github.com/epoko77-ai/im-not-ai/blob/06e8c3d63007343b04bc2640420b551dce3d27c0/scripts/verify_gates.py"
+            }
+          ],
+          "dependency_audit": "실행 스크립트는 Python 3 표준 라이브러리를 사용합니다. 스크립트 실행과 실제 윤문은 미검증입니다.",
+          "redistribution_review": "MIT 원본과 라이선스를 고정 링크로 제공합니다.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "history": [
+            {
+              "id": "humanize-korean",
+              "name": "humanize-korean",
+              "action": "install",
+              "version": "2.5.4",
+              "date": "2026-12-11",
+              "summary": "고정 커밋의 한국어 윤문 스킬을 설치했습니다. Codex 원본과 Claude Code 연결을 사용하며, 사용자 직접 호출만 허용합니다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "humanize-korean 설치 폴더",
+            "owned_links": "이 원본을 가리키는 Claude Code 링크",
+            "shared_runtime": "Python 3 유지",
+            "user_outputs": "윤문 작업 결과 보관",
+            "recovery": "고정 커밋 검토 후 직접 호출 설정으로 다시 설치"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "humanize-korean",
+          "name": "humanize-korean",
+          "action": "install",
+          "version": "2.5.4",
+          "date": "2026-12-11",
+          "summary": "고정 커밋의 한국어 윤문 스킬을 설치했습니다. Codex 원본과 Claude Code 연결을 사용하며, 사용자 직접 호출만 허용합니다."
         }
       ]
     }
