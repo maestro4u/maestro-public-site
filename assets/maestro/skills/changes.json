@@ -355,7 +355,7 @@
       "action": "install",
       "version": "1.1.0",
       "date": "2026-12-18",
-      "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 네이티브 CLI와 실제 작업은 미검증 상태입니다."
+      "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 설치 후 화면 읽기 1건을 확인했습니다. 클릭과 입력은 검증하지 않았습니다."
     }
   ]
 }

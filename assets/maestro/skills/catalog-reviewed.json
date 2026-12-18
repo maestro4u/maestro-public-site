@@ -11987,7 +11987,7 @@
       "name": "skydive-mac-cli",
       "title": "Skydive로 Mac 화면 작업하기",
       "category": "운영·연결",
-      "summary": "잠금이 풀린 Mac에서 ChatGPT Skydive로 표를 읽거나 실제 화면을 조작합니다. 요청과 답이 작업 기록에 남으므로 회사 자료와 비밀 정보는 입력하지 마세요. 비공개 SQLite 스키마 4와 영어 화면 이름에 비공식적으로 의존합니다. 첫 사용 시 CLI를 내려받습니다. 실제 실행은 검증하지 않았습니다.",
+      "summary": "잠금이 풀린 Mac에서 ChatGPT Skydive로 표를 읽거나 실제 화면을 조작합니다. 요청과 답이 작업 기록에 남으므로 회사 자료와 비밀 정보는 입력하지 마세요. 비공개 SQLite 스키마 4와 영어 화면 이름에 비공식적으로 의존합니다. 첫 사용 시 CLI를 내려받습니다. 화면 읽기 1건을 확인했고 클릭·입력은 미검증입니다.",
       "example": "Skydive로 화면에 열린 공개 시간표를 읽고 출발 시각과 목적지만 표로 정리해 줘.",
       "result": "화면에서 읽은 표 또는 지정한 작업의 처리 결과",
       "platforms": [
@@ -12066,7 +12066,7 @@
               "action": "install",
               "version": "1.1.0",
               "date": "2026-12-18",
-              "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 네이티브 CLI와 실제 작업은 미검증 상태입니다."
+              "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 설치 후 화면 읽기 1건을 확인했습니다. 클릭과 입력은 검증하지 않았습니다."
             }
           ],
           "uninstall": {
@@ -12086,7 +12086,7 @@
           "action": "install",
           "version": "1.1.0",
           "date": "2026-12-18",
-          "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 네이티브 CLI와 실제 작업은 미검증 상태입니다."
+          "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 설치 후 화면 읽기 1건을 확인했습니다. 클릭과 입력은 검증하지 않았습니다."
         }
       ],
       "references": [
