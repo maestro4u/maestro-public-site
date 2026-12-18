@@ -348,6 +348,14 @@
       "version": "2.5.4",
       "date": "2026-12-11",
       "summary": "고정 커밋의 한국어 윤문 스킬을 설치했습니다. Codex 원본과 Claude Code 연결을 사용하며, 사용자 직접 호출만 허용합니다."
+    },
+    {
+      "id": "direct-skydive-mac-cli",
+      "name": "skydive-mac-cli",
+      "action": "install",
+      "version": "1.1.0",
+      "date": "2026-12-18",
+      "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 네이티브 CLI와 실제 작업은 미검증 상태입니다."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11",
+  "checked": "2026-12-18",
   "entries": [
     {
       "id": "direct-ask-matt",
@@ -11979,6 +11979,128 @@
           "version": "2.5.4",
           "date": "2026-12-11",
           "summary": "고정 커밋의 한국어 윤문 스킬을 설치했습니다. Codex 원본과 Claude Code 연결을 사용하며, 사용자 직접 호출만 허용합니다."
+        }
+      ]
+    },
+    {
+      "id": "direct-skydive-mac-cli",
+      "name": "skydive-mac-cli",
+      "title": "Skydive로 Mac 화면 작업하기",
+      "category": "운영·연결",
+      "summary": "잠금이 풀린 Mac에서 ChatGPT Skydive로 표를 읽거나 실제 화면을 조작합니다. 요청과 답이 작업 기록에 남으므로 회사 자료와 비밀 정보는 입력하지 마세요. 비공개 SQLite 스키마 4와 영어 화면 이름에 비공식적으로 의존합니다. 첫 사용 시 CLI를 내려받습니다. 실제 실행은 검증하지 않았습니다.",
+      "example": "Skydive로 화면에 열린 공개 시간표를 읽고 출발 시각과 목적지만 표로 정리해 줘.",
+      "result": "화면에서 읽은 표 또는 지정한 작업의 처리 결과",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "PallavAg/skydive-mac-cli",
+      "modified": "2026-12-16T22:51:02+00:00",
+      "installed_at": "2026-12-18T12:43:13.616553+00:00",
+      "saved_at": "2026-12-18T12:43:13.616553+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "Give ChatGPT Skydive a bounded desktop task on a local unlocked Mac. Read visible macOS apps, operate an app for the user, or extract tables and lists as structured data for any shell-capable agent. Use for explicit Skydive requests or desktop work without a suitable direct tool.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-skydive-mac-cli",
+          "version": "1.1.0",
+          "license": "MIT (Copyright (c) 2026 PallavAg)",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/PallavAg/skydive-mac-cli",
+            "installed_upstream_commit": "77c9baef50f7a3031497bd788f88c7f0a02738ff",
+            "skill_path": "skills/skydive-mac-cli",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/PallavAg/skydive-mac-cli/blob/77c9baef50f7a3031497bd788f88c7f0a02738ff/skills/skydive-mac-cli/SKILL.md",
+            "bundle_version": "1.1.0",
+            "license_url": "https://github.com/PallavAg/skydive-mac-cli/blob/77c9baef50f7a3031497bd788f88c7f0a02738ff/LICENSE"
+          },
+          "installed_copy": {
+            "local_policy_overrides": false,
+            "upstream_byte_identical": true
+          },
+          "bundle": {
+            "id": "skydive-mac-cli-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "skydive-mac-cli"
+            ]
+          },
+          "files": [
+            {
+              "path": "SKILL.md",
+              "bytes": 4064,
+              "sha256": "9c3e63636e47f54a8116db3329b9fadd6e3d545717e11692a771e9e1e86e3ec5",
+              "url": "https://github.com/PallavAg/skydive-mac-cli/blob/77c9baef50f7a3031497bd788f88c7f0a02738ff/skills/skydive-mac-cli/SKILL.md"
+            },
+            {
+              "path": "agents/openai.yaml",
+              "bytes": 242,
+              "sha256": "e81e577b19487317a1f9a07ee678682dd669810687ea349616a90a3d93456123",
+              "url": "https://github.com/PallavAg/skydive-mac-cli/blob/77c9baef50f7a3031497bd788f88c7f0a02738ff/skills/skydive-mac-cli/agents/openai.yaml"
+            },
+            {
+              "path": "scripts/run",
+              "bytes": 2325,
+              "sha256": "c50947b876f78774b345a73b0d9eedfb55d83a47eb049cf953d51fc3a8f16993",
+              "url": "https://github.com/PallavAg/skydive-mac-cli/blob/77c9baef50f7a3031497bd788f88c7f0a02738ff/skills/skydive-mac-cli/scripts/run"
+            }
+          ],
+          "dependencies": [
+            "macOS 26 이상",
+            "ChatGPT Skydive",
+            "손쉬운 사용 권한",
+            "skydive-mac-cli 1.1.0"
+          ],
+          "dependency_audit": "첫 작업 또는 설정 때 실행기가 npm 또는 GitHub 릴리스에서 CLI 1.1.0을 받아 고정 SHA-256과 대조합니다. 손쉬운 사용 권한은 사용자가 직접 허용합니다. 비공식 SQLite 스키마 4와 영어 UI에 의존합니다.",
+          "redistribution_review": "MIT. 고정 커밋의 원문과 라이선스에 연결합니다.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "history": [
+            {
+              "id": "direct-skydive-mac-cli",
+              "name": "skydive-mac-cli",
+              "action": "install",
+              "version": "1.1.0",
+              "date": "2026-12-18",
+              "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 네이티브 CLI와 실제 작업은 미검증 상태입니다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "이 항목에 기록된 스킬 파일 3개",
+            "owned_links": "해당 원본을 가리키는 Claude 링크만",
+            "shared_runtime": "CLI 캐시는 다른 사용처를 확인한 뒤 별도 관리",
+            "user_outputs": "사용자 파일과 작업 기록 보존",
+            "recovery": "명세를 백업하고 고정 커밋의 파일과 공유 링크 복구"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-skydive-mac-cli",
+          "name": "skydive-mac-cli",
+          "action": "install",
+          "version": "1.1.0",
+          "date": "2026-12-18",
+          "summary": "Mac 화면 작업용 Skydive 스킬을 설치했습니다. Codex와 Claude Code가 원본 하나를 공유합니다. 네이티브 CLI와 실제 작업은 미검증 상태입니다."
+        }
+      ],
+      "references": [
+        {
+          "title": "Skydive Mac CLI 원본",
+          "url": "https://github.com/PallavAg/skydive-mac-cli/tree/77c9baef50f7a3031497bd788f88c7f0a02738ff",
+          "purpose": "설치 버전의 코드와 사용 조건 확인",
+          "type": "official"
+        },
+        {
+          "title": "MIT 라이선스",
+          "url": "https://github.com/PallavAg/skydive-mac-cli/blob/77c9baef50f7a3031497bd788f88c7f0a02738ff/LICENSE",
+          "purpose": "저작권 및 이용 조건 확인",
+          "type": "official"
         }
       ]
     }
