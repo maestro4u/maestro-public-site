@@ -4,13 +4,32 @@
 <generator uri="https://github.com/jekyll/jekyll">Jekyll</generator>
 <link rel="self" type="application/atom+xml" href="https://maestro4u.kr/feed.xml" />
 <link rel="alternate" type="text/html" href="https://maestro4u.kr" />
-<updated>2026-12-19T09:20:43+00:00</updated>
+<updated>2026-12-26T07:08:22+00:00</updated>
 <id>https://maestro4u.kr/</id>
 <author>
   <name>Hoon Kim</name>
   <uri>https://maestro4u.kr/</uri>
   <email>huni.kim@gmail.com</email>
 </author>
+
+
+<entry>
+  <title type="html"><![CDATA[AI에게 주차장 실시설계를 맡겨 본 28시간]]></title>
+  <link rel="alternate" type="text/html" href="https://maestro4u.kr/blog/ai-detailed-design-28-hours/" />
+  <id>https://maestro4u.kr/blog/ai-detailed-design-28-hours</id>
+  <published>2026-12-26T07:07:00+00:00</published>
+  <updated>2026-12-26T07:07:00+00:00</updated>
+  <author>
+    <name>Hoon Kim</name>
+    <uri>https://maestro4u.kr</uri>
+    <email>huni.kim@gmail.com</email>
+  </author>
+  <content type="html">
+    &lt;p&gt;&lt;a href=&quot;/_private/blog/ai-detailed-design-28-hours/&quot;&gt;개념설계 도면 몇 장으로 시작해 DWG 100개, 계산서, 3D 모델까지. AI와 함께한 실시설계 28시간의 과정과 한계, 그리고 AI와 일하는 원칙 10가지를 정리했습니다.&lt;/a&gt;&lt;/p&gt;
+
+    &lt;p&gt;&lt;a href=&quot;https://maestro4u.kr/blog/ai-detailed-design-28-hours/&quot;&gt;AI에게 주차장 실시설계를 맡겨 본 28시간&lt;/a&gt; was originally published by Hoon Kim at &lt;a href=&quot;https://maestro4u.kr&quot;&gt;Maestro for You&lt;/a&gt; on December 26, 2026.&lt;/p&gt;
+  </content>
+</entry>
 
 
 
@@ -314,9 +333,6 @@
     &lt;p&gt;&lt;a href=&quot;https://maestro4u.kr/blog/tailscale-windows-app-remote-access/&quot;&gt;Tailscale과 Windows App으로 사무실 PC 원격접속하기&lt;/a&gt; was originally published by Hoon Kim at &lt;a href=&quot;https://maestro4u.kr&quot;&gt;Maestro for You&lt;/a&gt; on October 16, 2026.&lt;/p&gt;
   </content>
 </entry>
-
-
-
 
 
 
