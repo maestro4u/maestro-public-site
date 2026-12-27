@@ -12761,6 +12761,230 @@
           "type": "official"
         }
       ]
+    },
+    {
+      "id": "direct-research-visuals",
+      "name": "research-visuals",
+      "title": "Research Visuals로 조사 결과 시각화하기",
+      "category": "설계·시각화",
+      "summary": "검증한 수치로 HTML·SVG 차트를 만들고 표는 편집 가능한 형태로 유지합니다. 외부 이미지 생성에는 비용이 들 수 있으므로 별도 승인 후 사용하고 업무자료는 전송하지 않습니다.",
+      "example": "공개 통계로 연도별 변화 그래프를 만들고 원래 표와 단위를 함께 보여 줘.",
+      "result": "편집 가능한 표와 정량 차트",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "google-gemini/demolab",
+      "modified": "2026-12-27T09:14:20.633167+00:00",
+      "installed_at": "2026-12-27T09:14:20.633428+00:00",
+      "saved_at": "2026-12-27T09:14:20.633428+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "Research report visuals. Use after gathering verified evidence for charts, diagrams, hardware cutaways, editorial or science illustrations, and maps. Keep tables native; skip visuals on text-only asks or when prose suffices.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-research-visuals",
+          "version": "1.0.0",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/google-gemini/demolab",
+            "installed_upstream_commit": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+            "skill_path": "skills/research-visuals",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/research-visuals/SKILL.md",
+            "bundle_version": "1.0.0"
+          },
+          "installed_copy": {
+            "local_policy_overrides": false,
+            "upstream_byte_identical": true,
+            "note": "스킬 원본과 저장소 LICENSE. 도구별 사용 기준은 별도 관리합니다."
+          },
+          "bundle": {
+            "id": "research-visuals-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "research-visuals"
+            ]
+          },
+          "files": [
+            {
+              "path": "LICENSE",
+              "bytes": 11358,
+              "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+              "url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/LICENSE"
+            },
+            {
+              "path": "SKILL.md",
+              "bytes": 4852,
+              "sha256": "2c1572884b3c4c7a111ab966cf52f32c4c6fd69b39beea7edc97df19c8a39d44",
+              "url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/research-visuals/SKILL.md"
+            },
+            {
+              "path": "references/nano-banana-3.md",
+              "bytes": 7982,
+              "sha256": "34affcdad8d99b2ee29743d92b4f4a95f29c3ec73bfd3c0a166ece444c94a1c9",
+              "url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/research-visuals/references/nano-banana-3.md"
+            },
+            {
+              "path": "scripts/nb3.py",
+              "bytes": 6066,
+              "sha256": "63f3f97b489b490423f53250c3608db4773f8a9b761104367f4ed9567f850489",
+              "url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/research-visuals/scripts/nb3.py"
+            }
+          ],
+          "dependency_audit": "HTML/SVG 우선. 선택형 Python 도우미는 Google API에 프롬프트와 입력 이미지를 전송합니다. 별도 키와 비용 확인이 필요합니다.",
+          "redistribution_review": "Apache-2.0. 고정된 원본 링크와 파일 정보 제공.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "원본 대조와 도우미 도움말만 확인했습니다. 외부 API는 호출하지 않았습니다.",
+          "history": [
+            {
+              "id": "direct-research-visuals",
+              "name": "research-visuals",
+              "action": "install",
+              "version": "1.0.0",
+              "date": "2026-12-27",
+              "summary": "Research Visuals로 조사 결과 시각화하기 스킬을 Codex에 설치하고 Claude Code에서 같은 원본을 연결했습니다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "research-visuals skill directory",
+            "owned_links": "Claude symlink to the original",
+            "shared_runtime": "Keep shared runtimes",
+            "user_outputs": "Preserve project outputs",
+            "recovery": "Reinstall the pinned commit and restore the shared link"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-research-visuals",
+          "name": "research-visuals",
+          "action": "install",
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "summary": "Research Visuals로 조사 결과 시각화하기 스킬을 Codex에 설치하고 Claude Code에서 같은 원본을 연결했습니다."
+        }
+      ],
+      "references": [
+        {
+          "title": "Google Gemini DemoLab 원본",
+          "url": "https://github.com/google-gemini/demolab",
+          "purpose": "스킬 원문과 사용 방법",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "direct-gemini-frontend-design",
+      "name": "gemini-frontend-design",
+      "title": "Gemini Frontend Design으로 웹 화면 설계하기",
+      "category": "설계·시각화",
+      "summary": "새 웹사이트의 첫 화면과 글꼴, 여백, 움직임을 설계하고 모바일 배치를 점검합니다. 기존 사이트의 디자인과 접근성 기준을 우선합니다.",
+      "example": "통계 대시보드 첫 화면에 검색과 표를 배치하고 휴대폰에서 글자가 잘리는지 확인해 줘.",
+      "result": "반응형 웹 화면 시안과 검토 기준",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "google-gemini/demolab",
+      "modified": "2026-12-27T09:14:20.634011+00:00",
+      "installed_at": "2026-12-27T09:14:20.634190+00:00",
+      "saved_at": "2026-12-27T09:14:20.634190+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web interfaces, covering layout, color, typography, custom imagery, and motion.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-gemini-frontend-design",
+          "version": "1.0.0",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/LICENSE",
+          "entrypoint": "SKILL.md",
+          "source": {
+            "repository": "https://github.com/google-gemini/demolab",
+            "installed_upstream_commit": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+            "skill_path": "skills/gemini-frontend-design",
+            "skill_path_status": "confirmed",
+            "skill_md_url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/gemini-frontend-design/SKILL.md",
+            "bundle_version": "1.0.0"
+          },
+          "installed_copy": {
+            "local_policy_overrides": false,
+            "upstream_byte_identical": true,
+            "note": "스킬 원본과 저장소 LICENSE. 도구별 사용 기준은 별도 관리합니다."
+          },
+          "bundle": {
+            "id": "gemini-frontend-design-skill",
+            "skill_count": 1,
+            "skill_names": [
+              "gemini-frontend-design"
+            ]
+          },
+          "files": [
+            {
+              "path": "LICENSE",
+              "bytes": 11358,
+              "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+              "url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/LICENSE"
+            },
+            {
+              "path": "SKILL.md",
+              "bytes": 15982,
+              "sha256": "ddb259be8994bd83beaac0c70eaa0d199175c4b54e4200bed5b82c0ec1614e23",
+              "url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/gemini-frontend-design/SKILL.md"
+            }
+          ],
+          "dependency_audit": "지침 문서만 포함합니다. 외부 글꼴과 이미지 사용 전 사이트 정책을 확인합니다.",
+          "redistribution_review": "Apache-2.0. 고정된 원본 링크와 파일 정보 제공.",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "지침 파일의 원본과 연결을 확인했습니다. 실제 사이트 적용은 별도입니다.",
+          "history": [
+            {
+              "id": "direct-gemini-frontend-design",
+              "name": "gemini-frontend-design",
+              "action": "install",
+              "version": "1.0.0",
+              "date": "2026-12-27",
+              "summary": "Gemini Frontend Design으로 웹 화면 설계하기 스킬을 Codex에 설치하고 Claude Code에서 같은 원본을 연결했습니다."
+            }
+          ],
+          "uninstall": {
+            "owned_skill_files": "gemini-frontend-design skill directory",
+            "owned_links": "Claude symlink to the original",
+            "shared_runtime": "Keep shared runtimes",
+            "user_outputs": "Preserve project outputs",
+            "recovery": "Reinstall the pinned commit and restore the shared link"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-gemini-frontend-design",
+          "name": "gemini-frontend-design",
+          "action": "install",
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "summary": "Gemini Frontend Design으로 웹 화면 설계하기 스킬을 Codex에 설치하고 Claude Code에서 같은 원본을 연결했습니다."
+        }
+      ],
+      "references": [
+        {
+          "title": "Google Gemini DemoLab 원본",
+          "url": "https://github.com/google-gemini/demolab",
+          "purpose": "스킬 원문과 사용 방법",
+          "type": "official"
+        }
+      ]
     }
   ],
   "counting": "직접 관리 항목은 실제 원본 경로로 중복 제거. 플러그인은 등록된 출처별 항목으로 구분. 예시 요청은 제안이며 사용 실적이 아님. 최근순은 SKILL.md 파일 수정 시각. 별도 앱에서 세션에 제공하는 미등록 확장과 내장 명령은 제외. 스킬이 아닌 명령줄 도구는 kind: cli로 표시해 함께 기록하며 카드 표지에 CLI로 나타냄.",

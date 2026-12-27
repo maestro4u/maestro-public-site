@@ -364,6 +364,22 @@
       "version": "2.15.0",
       "date": "2026-12-27",
       "summary": "UI UX Pro Max를 설치하고 Codex와 Claude Code가 같은 원본을 사용하도록 연결했습니다. 한글 글꼴 검색과 프로젝트별 디자인 기준 저장을 확인했습니다."
+    },
+    {
+      "id": "direct-research-visuals",
+      "name": "research-visuals",
+      "action": "install",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "summary": "Research Visuals로 조사 결과 시각화하기 스킬을 Codex에 설치하고 Claude Code에서 같은 원본을 연결했습니다."
+    },
+    {
+      "id": "direct-gemini-frontend-design",
+      "name": "gemini-frontend-design",
+      "action": "install",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "summary": "Gemini Frontend Design으로 웹 화면 설계하기 스킬을 Codex에 설치하고 Claude Code에서 같은 원본을 연결했습니다."
     }
   ]
 }
