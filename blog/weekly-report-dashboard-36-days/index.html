@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>주간업무표에서 부서 대시보드까지, AI와 함께 만든 36일 · Maestro for You</title>
+<meta name="description" content="주간업무표를 웹으로 옮기려던 일이 36일 만에 부서 대시보드가 됐습니다. 코드를 직접 쓰지 않고 지시와 확인으로 만든 과정, 그리고 여러 번 틀리고 고친 기록입니다.">
+<link rel="canonical" href="https://maestro4u.kr/blog/weekly-report-dashboard-36-days/">
+<meta property="og:title" content="주간업무표에서 부서 대시보드까지, AI와 함께 만든 36일"><meta property="og:description" content="토목엔지니어 Hoon Kim의 업무와 배움, 일상과 여행을 연결하는 기록 공간."><meta property="og:url" content="https://maestro4u.kr/blog/weekly-report-dashboard-36-days/"><meta property="og:type" content="article">
+<link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Maestro for You">
+<link rel="stylesheet" href="/assets/maestro/fonts/pretendard.css">
+<link rel="stylesheet" href="/assets/maestro/fonts/maru.css">
+
+<link rel="stylesheet" href="/assets/maestro/site.css?v=20261018-compact-pagination"><script src="/assets/maestro/site.js?v=20261018-compact-pagination" defer></script>
+
+
+
+
+
+
+<link rel="stylesheet" href="/assets/maestro/media-layout.css?v=20261114">
+<script src="/assets/maestro/media-layout.js?v=20261114" defer></script>
+
+</head><body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="site-header shell"><a class="brand" href="/" aria-label="Maestro for You 홈"><span class="brand-mark">m<span>°</span></span><span>maestro<span class="brand-for">for you</span></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">메뉴 <span aria-hidden="true">☰</span></button><nav id="site-nav" aria-label="주 메뉴"><a href="/blog/">기록</a><details class="nav-group"><summary>사진과 여행 <span aria-hidden="true">⌄</span></summary><div class="nav-children"><a href="/journeys/">전체 보기</a><a href="/journeys/business/">업무상 출장</a><a href="/journeys/daily/">개인의 일상</a></div></details><a href="/projects/">프로젝트</a><details class="nav-group"><summary>배움과 교육 <span aria-hidden="true">⌄</span></summary><div class="nav-children"><a href="/learning/">전체 보기</a><a href="/learning/study/">배움과정</a><a href="/learning/education/">교육과정</a><a href="/learning/skills/">스킬 카탈로그</a></div></details><a href="/about/">소개</a><a class="search-link" href="/search/" aria-label="전체 기록 검색"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span>검색</span></a></nav></header>
+<main id="main"><article class="article-shell shell"><a class="back-link" href="/blog/">← 기록으로 돌아가기</a><header class="article-heading"><p class="eyebrow">THE JOURNAL / 2027.01.01</p><h1>주간업무표에서 부서 대시보드까지, AI와 함께 만든 36일</h1><p class="article-deck">주간업무표를 웹으로 옮기려던 일이 36일 만에 부서 대시보드가 됐습니다. 코드를 직접 쓰지 않고 지시와 확인으로 만든 과정, 그리고 여러 번 틀리고 고친 기록입니다.</p><div class="article-byline"><span>Hoon Kim</span><span>·</span><time datetime="2027-01-01T13:04:33+00:00">2027년 01월 01일</time></div></header>
+
+<div class="prose"><p>저는 설계회사에서 한 부서를 맡고 있습니다. 2026년 11월 27일 밤, 매주 쓰는 주간업무표를 웹 화면으로 옮기는 일을 AI에게 맡겼습니다. 처음 생각한 것은 버튼 하나였습니다. 기존 회의 화면 위에 ‘주간업무자료’ 버튼을 달고, 누르면 표가 나오게 하는 것이었습니다.</p>
+
+<p>36일이 지난 지금은 직원이 일지를 쓰는 화면, 부서장이 수주와 수금을 보는 대시보드, 휴대폰 메모, 녹음을 회의록으로 바꾸는 기능까지 붙었습니다. 저는 코드를 직접 쓰지 않았습니다. 지시하고, 써 보고, 틀린 것을 지적했습니다.</p>
+
+<p>이 글에는 그 과정을 적었습니다. 잘된 것보다 틀린 것을 더 자세히 적었습니다. 화면은 모두 지어낸 자료로 다시 만든 것입니다.</p>
+
+<h2 id="숫자로-본-36일">숫자로 본 36일</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>항목</th>
+      <th>결과</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>기간</td>
+      <td>2026년 11월 27일 ~ 2027년 1월 1일</td>
+    </tr>
+    <tr>
+      <td>회사 컴퓨터에서 남긴 지시</td>
+      <td>600번 남짓 (입찰 검토 같은 곁가지 포함)</td>
+    </tr>
+    <tr>
+      <td>프로그램</td>
+      <td>약 1만 2천 줄에서 약 2만 4천 줄로</td>
+    </tr>
+    <tr>
+      <td>고치기 전에 남긴 프로그램 사본</td>
+      <td>340여 개</td>
+    </tr>
+    <tr>
+      <td>사용한 AI</td>
+      <td>Claude Code, Codex</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/timeline.png" alt="11월 27일부터 1월 1일까지 만든 일과 틀린 것을 고친 일을 날짜순으로 적은 시간표"></p>
+
+<p><em>속이 빈 점이 틀린 것을 찾아 고친 때입니다.</em></p>
+
+<h2 id="왜-시작했나">왜 시작했나</h2>
+
+<p>주간업무표는 팀마다 한글 파일로 쓰고 PDF로 모으는 자료였습니다. 과업 이름, 공정률, 지난주에 한 일, 이번 주에 할 일, 수금 계획과 실적이 한 줄에 들어갑니다. 받아 본 양식은 가로 A4 여섯 쪽이었습니다.</p>
+
+<p>표에는 부서 운영에 필요한 정보가 거의 다 있습니다. 그런데 파일 안에 있는 글자는 더하거나 비교할 수 없습니다. 수금이 얼마나 됐는지, 공정이 늦은 과업이 무엇인지 보려면 다른 자료를 또 열어야 합니다.</p>
+
+<p>그래서 기준을 하나 세웠습니다. <strong>직원은 한 번만 입력하고, 나머지는 프로그램이 이어 준다.</strong></p>
+
+<h2 id="첫날-밤-계획서부터-쓰게-했다">첫날 밤, 계획서부터 쓰게 했다</h2>
+
+<p>바로 만들라고 하지 않았습니다. 가능한지부터 묻고 계획서를 받았습니다. 계획서는 10분 사이에 다섯 번 바뀌었습니다. 바뀐 것은 화면이 아니라 규칙이었습니다. 누가 쓸 수 있는가, 두 사람이 동시에 열면 어떻게 되는가, 이미 쓴 한글 파일은 어떻게 가져오는가.</p>
+
+<p>기존 회의 사이트에 붙이려던 계획은 첫날 막혔습니다. 그 사이트의 원본 소스가 어디 있는지 찾지 못했습니다. 그래서 따로 도는 시험판을 먼저 만들었고, 그것이 지금 프로그램의 시작이 됐습니다. 결과적으로 기존 시스템은 건드리지 않고 고칠 수 있었습니다.</p>
+
+<p>초기에는 맥에서 Codex와 Claude를 함께 썼습니다. 한쪽이 화면을 만들면 다른 쪽은 서버를 맡고, 배포하기 전에 서로의 결과를 검토하게 했습니다. 이틀 뒤에는 수금, 매출이익, 직원 업무량을 보는 대시보드의 뼈대가 생겼습니다.</p>
+
+<p>11월 30일에 설치 파일로 묶어 회사 윈도우 컴퓨터로 옮겼습니다. 다른 부서도 자기 컴퓨터에 따로 설치해 쓸 수 있게 하려는 것이었습니다. 맥에서 되던 PDF 불러오기가 윈도우에서는 되지 않아 변환 도구를 따로 설치했습니다.</p>
+
+<h2 id="구조는-단순하게-두었다">구조는 단순하게 두었다</h2>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/structure.png" alt="직원 입력, 회사 시스템 자료, 공정보고 PDF가 회사 안 컴퓨터 한 대로 모여 주간업무표, 대시보드, 백업으로 나가는 구성도"></p>
+
+<p>서버는 파이썬으로 만든 프로그램이고, 자료는 SQLite 파일 하나에 들어갑니다. SQLite는 별도 서버 없이 파일 하나로 쓰는 데이터베이스입니다. 사무실에 늘 켜 두는 컴퓨터 한 대면 됩니다.</p>
+
+<p>회사 시스템의 자료는 AI가 조회만 해서 엑셀로 정리한 뒤 대시보드에 올립니다. 로그인은 제가 직접 하고, 저장이나 승인 버튼은 누르지 못하게 규칙으로 정해 두었습니다.</p>
+
+<p>직원이 쓰는 화면은 이렇습니다. 과업을 고르고 지난주에 한 일과 이번 주에 할 일을 적습니다.</p>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/weekly-input.png" alt="과업 하나에 지난주 업무와 이번주 업무를 나란히 적는 입력 화면. 가상 자료"></p>
+
+<p>입력한 글은 부서 전체 표의 해당 과업 칸에 이름과 함께 들어갑니다. 회의 때는 이 표를 그대로 보고, 필요하면 PDF나 한글 파일로 내려받습니다.</p>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/weekly-table.png" alt="과업별 공정률, 수금, 지난주와 이번주 업무가 한 줄에 보이는 주간업무표. 가상 자료"></p>
+
+<p>두 칸을 확대하면 이렇습니다. 위는 팀에서 정리한 요약, 아래는 직원이 적은 일지입니다.</p>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/weekly-table-detail.png" alt="주간업무표의 지난주 업무와 이번주 업무 칸을 확대한 그림. 팀 요약 아래에 직원 이름과 개인 일지가 붙는다. 가상 자료"></p>
+
+<p>같은 자료에 수금 자료를 더하면 대시보드가 됩니다. 아래쪽 ‘결론’은 그때그때 자료로 계산한 문장입니다.</p>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/dashboard-cash.png" alt="연간 수금 목표와 월별 수금 막대, 결론 네 줄이 나오는 대시보드. 가상 자료"></p>
+
+<h2 id="가장-많이-틀린-것은-날짜였다">가장 많이 틀린 것은 날짜였다</h2>
+
+<p>기록을 다시 읽어 보니 같은 자리에서 여러 번 틀린 것은 수금 계산이 아니라 ‘이번 주’였습니다.</p>
+
+<p>12월 7일, 직원들이 입력을 시작했는데 표에 아무것도 보이지 않았습니다. 12월 11일에는 지난주 표에 적은 ‘이번 주 업무’가 새 표의 ‘지난주 업무’로 넘어오지 않는 것을 알았습니다. 같은 일을 두 번 적어야 했습니다. 그래서 두 칸을 아예 같은 자료로 묶었습니다.</p>
+
+<p>그런데 일주일 뒤에 또 틀렸습니다. 12월 21일 표에서 입력칸을 열면 12월 7일과 14일 주가 나왔습니다. 그때 제가 적은 말입니다.</p>
+
+<blockquote>
+  <p>“12/14가 전주가 되고 12/21이 이번주가 되어야 하는거 아냐?”</p>
+</blockquote>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/week-link.png" alt="12월 14일 표의 이번주 업무가 12월 21일 표의 지난주 업무로 이어지는 그림과 12월 18일 오류 설명"></p>
+
+<ul>
+  <li><strong>증상:</strong> 입력칸의 날짜가 2주 앞으로 밀림. 직원이 다음 주 업무를 넣지 못함</li>
+  <li><strong>원인:</strong> 표를 여는 쪽과 입력칸 쪽이 각각 한 주씩 앞으로 당김</li>
+  <li><strong>해결:</strong> 한쪽은 표의 날짜를 그대로 넘기기만 하고, 계산은 한 곳에서만 함</li>
+</ul>
+
+<p>사람끼리는 “이번 주”라고 하면 통합니다. 프로그램에는 통하지 않습니다. 금요일에 쓰는 ‘이번 주’와 월요일 회의에서 보는 ‘이번 주’는 다른 주입니다. 처음에 날짜 예시를 두 줄만 적어 주었다면 여러 번 고치지 않았을 것입니다.</p>
+
+<h2 id="숫자가-맞지-않을-때는-사람이-먼저-알았다">숫자가 맞지 않을 때는 사람이 먼저 알았다</h2>
+
+<p>12월 4일에는 월별 근무 시간이 본인 기록과 맞지 않는다는 말이 직원들에게서 나왔습니다. 확인해 보니 프로그램의 덧셈은 맞았습니다. 가져온 자료가 모자랐습니다. 다른 부서 과업에 참여해 적은 시간이 빠져 있었고, 유급휴가도 세지 않았습니다.</p>
+
+<p>이 일 뒤로 자료를 올릴 때마다 시간이 비는 날을 찾아 원인별로 나누게 했습니다. 계산이 맞는지보다 <strong>빠진 자료가 없는지</strong>를 먼저 봅니다.</p>
+
+<p>공정률도 비슷했습니다. 직원이 적은 값과 발주처에 낸 공정보고서의 값이 달랐고, 보고서를 올려도 제가 말해야만 고쳐졌습니다.</p>
+
+<blockquote>
+  <p>“매번 너보고 수정하라고 해야만 수정이 되는거야?”</p>
+</blockquote>
+
+<p>그 뒤로 프로그램이 매일 보고서 PDF를 읽어 계획과 실적, 기준월을 맞춥니다. 읽지 못한 파일은 짐작해서 채우지 않고 ‘판독 실패’라고 표시합니다.</p>
+
+<p>최근에도 하나 틀렸습니다. 공개된 입찰 결과를 정리하면서 AI가 개찰 1순위 회사를 낙찰사로 적었습니다. 1순위가 심사에서 떨어지면 다음 순위로 넘어가는데, 그 뒤의 공고를 읽지 않은 것입니다. 낙찰사가 바뀐 사례를 찾아 고치고, 이제는 1순위와 낙찰을 다른 말로 구분합니다.</p>
+
+<h2 id="쓰는-사람이-늘자-새-문제가-나왔다">쓰는 사람이 늘자 새 문제가 나왔다</h2>
+
+<p><strong>동시에 고치기.</strong> 처음에는 한 사람이 수정하면 다른 사람은 기다려야 했습니다. 금요일에 여럿이 몰리면 쓸 수 없는 방식입니다. 이때는 이렇게 물었습니다.</p>
+
+<blockquote>
+  <p>“수정을 모든 직원이 동시에 해도 작성이 되도록 할수 있지? 문제가 있다면 먼저 알려줘”</p>
+</blockquote>
+
+<p>답을 듣고 칸 단위로 합치는 방식을 골랐습니다. 서로 다른 칸은 그대로 합치고, 같은 칸을 다르게 고쳤을 때만 누가 먼저 고쳤는지 보여 주고 묻습니다.</p>
+
+<p><strong>글 모양.</strong> 사람마다 쓰는 방식이 달라 표가 읽기 어려웠습니다. ‘한 줄에 한 가지 일, 날짜는 뒤 괄호’로 정하고, 입력칸에 예시를 넣고 점이 자동으로 붙게 했습니다. 안내문보다 입력칸을 바꾸는 편이 나았습니다.</p>
+
+<p><strong>접속 끊김.</strong> 12월 9일 오후 몇 분 동안 접속이 되지 않았습니다. 사무실 인터넷이 잠깐 끊긴 뒤 외부 연결 통로가 회복되지 못한 것이었습니다. 연결 방식을 더 안정적인 것으로 바꿨습니다.</p>
+
+<p><strong>디자인.</strong> 기능이 늘수록 화면은 지저분해졌습니다. 한 번은 “누가봐도 좀 세련되고 깔끔 신박하게 해줄수 없어?”라고 했고, 그 뒤로는 바로 고치게 하지 않고 시안 두세 개를 먼저 받아 골랐습니다.</p>
+
+<h2 id="휴대폰-메모와-회의록">휴대폰 메모와 회의록</h2>
+
+<p>12월 29일에는 휴대폰용 빠른 메모를 만들었습니다. 현장이나 이동 중에 떠오른 일을 글, 사진, 녹음으로 남기고, 사무실에서 과업을 골라 주간업무로 보냅니다.</p>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/quick-memo.png" alt="글을 적는 줄과 사진, 음성 녹음, 파일 버튼이 있는 휴대폰 메모 화면"></p>
+
+<p>1월 1일에는 녹음을 글로 바꾸는 버튼을 더했습니다. 처음에는 회사 컴퓨터 안에서만 바꾸게 했습니다. 자료가 밖으로 나가지 않으니 안전하지만 느렸습니다. 대본이 있는 20분 28초짜리 가상 회의를 만들어 비교했습니다.</p>
+
+<p><img src="/images/journal/2027-01-01-weekly-report-dashboard-36-days/voice-time.png" alt="20분 28초 회의를 글로 바꾸는 데 회사 컴퓨터는 12~24분, 외부 AI는 47초가 걸린 막대그래프"></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>방법</th>
+      <th>걸린 시간</th>
+      <th>글자 정확도</th>
+      <th>말한 사람 구분</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>회사 컴퓨터</td>
+      <td>12~24분</td>
+      <td>95.4%</td>
+      <td>89%</td>
+    </tr>
+    <tr>
+      <td>외부 AI (GPT-6.3 Astra)</td>
+      <td>47초</td>
+      <td>98.4%</td>
+      <td>95%</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>회의록까지 이어서 만들면 1분 35초였습니다. 다만 외부로 보내는 방식은 제 녹음만, 제가 직접 고를 때만 쓰게 막아 두었습니다. 아직은 가상 회의로만 시험했습니다. 실제 회의에 쓰기 전에 회사의 보안 확인이 먼저입니다.</p>
+
+<h2 id="전과-후">전과 후</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>일</th>
+      <th>전</th>
+      <th>지금</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>주간업무 작성</td>
+      <td>팀별 한글 파일</td>
+      <td>각자 입력, 표에 자동으로 모임</td>
+    </tr>
+    <tr>
+      <td>공정률 확인</td>
+      <td>보고서를 열어 비교</td>
+      <td>매일 자동 대조</td>
+    </tr>
+    <tr>
+      <td>수금 현황</td>
+      <td>별도 엑셀</td>
+      <td>대시보드에서 연도별로 봄</td>
+    </tr>
+    <tr>
+      <td>보관</td>
+      <td>파일마다 따로</td>
+      <td>매일 새벽 암호를 걸어 백업</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="아직-안-된-것">아직 안 된 것</h2>
+
+<ul>
+  <li><strong>모두가 쓰지는 않습니다.</strong> 많은 주에는 15명이 일지를 썼지만, 연말 주에는 6명이었습니다. 미입력 알림을 넣었어도 습관은 프로그램만으로 생기지 않습니다.</li>
+  <li><strong>시간이 얼마나 줄었는지 재지 않았습니다.</strong> 얼마나 편해졌는지 숫자로 말할 근거가 없습니다.</li>
+  <li><strong>코드를 제가 쓰지 않았습니다.</strong> 고장이 나면 AI에게 원인부터 물어야 합니다. 그래서 고치기 전에 사본을 남기고, 바꾼 내용을 날짜별로 기록하게 했습니다.</li>
+  <li><strong>자동으로 읽은 값도 확인이 필요합니다.</strong> 위의 낙찰사 오류처럼 그럴듯하게 틀립니다.</li>
+</ul>
+
+<h2 id="비슷한-일을-시작한다면">비슷한 일을 시작한다면</h2>
+
+<p>제가 다시 한다면 이 순서로 하겠습니다.</p>
+
+<ol>
+  <li>매주 반복해서 쓰는 표 하나를 고릅니다. 새 양식을 만들지 않습니다.</li>
+  <li>만들기 전에 계획서를 받습니다. 누가 쓰고 누가 보는지부터 정합니다.</li>
+  <li>지어낸 자료로 시험판을 돌려 봅니다.</li>
+  <li>날짜와 금액은 말로 설명하지 말고 예시를 적어 줍니다.</li>
+  <li>고치기 전 사본과 매일 백업을 첫 주에 만듭니다. 저는 자동 백업을 한 달이 지나서야 넣었습니다.</li>
+  <li>쓰는 사람의 불평을 그대로 지시로 옮깁니다.</li>
+</ol>
+
+<p>첫 지시는 이 정도면 충분합니다. 제가 겪은 실수를 반영해 다시 쓴 예시입니다.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>첨부한 주간업무표를 웹 화면으로 옮기려고 해. 바로 만들지 말고 계획서부터 써줘.
+
+- 쓰는 사람: 부서 직원 전원 / 보는 사람: 부서장과 직원
+- 같은 표를 여럿이 동시에 고칠 수 있어야 해
+- 12월 21일(월) 표의 지난주 업무는 12/14~12/18, 이번주 업무는 12/21~12/25야
+- 지난주 업무는 앞 표의 이번주 업무를 그대로 이어서 보여줘
+- 시험은 지어낸 자료로만 하고, 고치기 전에는 항상 사본을 남겨줘
+- 안 되는 것이나 확인하지 못한 것은 먼저 알려줘
+</code></pre></div></div>
+
+<h2 id="배운-것">배운 것</h2>
+
+<p>AI에게 일을 맡기면 만드는 시간은 짧아집니다. 대신 정하는 일이 남습니다. 수금은 부가세를 넣고 볼 것인가, 이번 주는 언제부터인가, 누가 누구의 글을 고쳐도 되는가. 600번 남짓한 지시를 다시 읽어 보니 많은 부분이 이런 결정이었습니다.</p>
+
+<p>기능을 더하는 말만큼 빼는 말도 많았습니다. “필요없는것 같어”, “하나로 합쳐줘” 같은 지시입니다. AI는 설명과 표를 자꾸 늘립니다. 무엇을 지울지는 매주 그 화면을 보는 사람이 정해야 했습니다.</p>
+
+<p>다음에는 2026년 한 해의 결과보고서를 이 자료로 마무리할 계획입니다.</p>
+
+<h2 id="사용한-도구">사용한 도구</h2>
+
+<ul>
+  <li><a href="https://claude.com/claude-code">Claude Code</a>, <a href="https://openai.com/codex/">Codex</a>: 계획, 코드 작성, 시험, 기록</li>
+  <li><a href="https://www.python.org/">Python</a>, <a href="https://sqlite.org/">SQLite</a>: 서버와 자료 저장</li>
+  <li><a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a>: 회사 컴퓨터 안에서 녹음을 글로 바꾸기</li>
+</ul>
+
+<p><em>이 글은 실제 작업 기록을 바탕으로 AI가 초안을 썼습니다. 수치는 2027년 1월 1일 기준입니다.</em></p>
+</div><div class="article-tags"><a href="/garden/#ai-업무-활용">#AI 업무 활용</a><a href="/garden/#claude-code">#Claude Code</a><a href="/garden/#codex">#Codex</a><a href="/garden/#대시보드">#대시보드</a><a href="/garden/#업무-자동화">#업무 자동화</a></div><div class="article-end"><span>기록은 여기서 이어집니다.</span><a class="text-link" href="/archive/">다른 기록 찾아보기 →</a></div></article>
+</main>
+<footer class="site-footer shell"><div><a class="footer-wordmark" href="/">maestro<span>for you</span></a><p>일하고, 배우고, 살아가는 기록.</p></div><div class="footer-links"><a href="/archive/">연도별 기록</a><a href="/feed.xml">RSS</a><a href="https://github.com/maestro4u">GitHub ↗</a></div><p class="copyright">© 2027 Hoon Kim · 오래 남을 것들을 차곡차곡.</p></footer>
+</body></html>

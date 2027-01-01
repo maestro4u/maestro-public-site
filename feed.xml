@@ -4,13 +4,292 @@
 <generator uri="https://github.com/jekyll/jekyll">Jekyll</generator>
 <link rel="self" type="application/atom+xml" href="https://maestro4u.kr/feed.xml" />
 <link rel="alternate" type="text/html" href="https://maestro4u.kr" />
-<updated>2026-12-26T07:08:22+00:00</updated>
+<updated>2027-01-01T13:14:52+00:00</updated>
 <id>https://maestro4u.kr/</id>
 <author>
   <name>Hoon Kim</name>
   <uri>https://maestro4u.kr/</uri>
   <email>huni.kim@gmail.com</email>
 </author>
+
+
+<entry>
+  <title type="html"><![CDATA[주간업무표에서 부서 대시보드까지, AI와 함께 만든 36일]]></title>
+  <link rel="alternate" type="text/html" href="https://maestro4u.kr/blog/weekly-report-dashboard-36-days/" />
+  <id>https://maestro4u.kr/blog/weekly-report-dashboard-36-days</id>
+  <published>2027-01-01T13:04:33+00:00</published>
+  <updated>2027-01-01T13:04:33+00:00</updated>
+  <author>
+    <name>Hoon Kim</name>
+    <uri>https://maestro4u.kr</uri>
+    <email>huni.kim@gmail.com</email>
+  </author>
+  <content type="html">
+    &lt;p&gt;저는 설계회사에서 한 부서를 맡고 있습니다. 2026년 11월 27일 밤, 매주 쓰는 주간업무표를 웹 화면으로 옮기는 일을 AI에게 맡겼습니다. 처음 생각한 것은 버튼 하나였습니다. 기존 회의 화면 위에 ‘주간업무자료’ 버튼을 달고, 누르면 표가 나오게 하는 것이었습니다.&lt;/p&gt;
+
+&lt;p&gt;36일이 지난 지금은 직원이 일지를 쓰는 화면, 부서장이 수주와 수금을 보는 대시보드, 휴대폰 메모, 녹음을 회의록으로 바꾸는 기능까지 붙었습니다. 저는 코드를 직접 쓰지 않았습니다. 지시하고, 써 보고, 틀린 것을 지적했습니다.&lt;/p&gt;
+
+&lt;p&gt;이 글에는 그 과정을 적었습니다. 잘된 것보다 틀린 것을 더 자세히 적었습니다. 화면은 모두 지어낸 자료로 다시 만든 것입니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;숫자로-본-36일&quot;&gt;숫자로 본 36일&lt;/h2&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;항목&lt;/th&gt;
+      &lt;th&gt;결과&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;기간&lt;/td&gt;
+      &lt;td&gt;2026년 11월 27일 ~ 2027년 1월 1일&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;회사 컴퓨터에서 남긴 지시&lt;/td&gt;
+      &lt;td&gt;600번 남짓 (입찰 검토 같은 곁가지 포함)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;프로그램&lt;/td&gt;
+      &lt;td&gt;약 1만 2천 줄에서 약 2만 4천 줄로&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;고치기 전에 남긴 프로그램 사본&lt;/td&gt;
+      &lt;td&gt;340여 개&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;사용한 AI&lt;/td&gt;
+      &lt;td&gt;Claude Code, Codex&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;속이 빈 점이 틀린 것을 찾아 고친 때입니다.&lt;/em&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;왜-시작했나&quot;&gt;왜 시작했나&lt;/h2&gt;
+
+&lt;p&gt;주간업무표는 팀마다 한글 파일로 쓰고 PDF로 모으는 자료였습니다. 과업 이름, 공정률, 지난주에 한 일, 이번 주에 할 일, 수금 계획과 실적이 한 줄에 들어갑니다. 받아 본 양식은 가로 A4 여섯 쪽이었습니다.&lt;/p&gt;
+
+&lt;p&gt;표에는 부서 운영에 필요한 정보가 거의 다 있습니다. 그런데 파일 안에 있는 글자는 더하거나 비교할 수 없습니다. 수금이 얼마나 됐는지, 공정이 늦은 과업이 무엇인지 보려면 다른 자료를 또 열어야 합니다.&lt;/p&gt;
+
+&lt;p&gt;그래서 기준을 하나 세웠습니다. &lt;strong&gt;직원은 한 번만 입력하고, 나머지는 프로그램이 이어 준다.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;첫날-밤-계획서부터-쓰게-했다&quot;&gt;첫날 밤, 계획서부터 쓰게 했다&lt;/h2&gt;
+
+&lt;p&gt;바로 만들라고 하지 않았습니다. 가능한지부터 묻고 계획서를 받았습니다. 계획서는 10분 사이에 다섯 번 바뀌었습니다. 바뀐 것은 화면이 아니라 규칙이었습니다. 누가 쓸 수 있는가, 두 사람이 동시에 열면 어떻게 되는가, 이미 쓴 한글 파일은 어떻게 가져오는가.&lt;/p&gt;
+
+&lt;p&gt;기존 회의 사이트에 붙이려던 계획은 첫날 막혔습니다. 그 사이트의 원본 소스가 어디 있는지 찾지 못했습니다. 그래서 따로 도는 시험판을 먼저 만들었고, 그것이 지금 프로그램의 시작이 됐습니다. 결과적으로 기존 시스템은 건드리지 않고 고칠 수 있었습니다.&lt;/p&gt;
+
+&lt;p&gt;초기에는 맥에서 Codex와 Claude를 함께 썼습니다. 한쪽이 화면을 만들면 다른 쪽은 서버를 맡고, 배포하기 전에 서로의 결과를 검토하게 했습니다. 이틀 뒤에는 수금, 매출이익, 직원 업무량을 보는 대시보드의 뼈대가 생겼습니다.&lt;/p&gt;
+
+&lt;p&gt;11월 30일에 설치 파일로 묶어 회사 윈도우 컴퓨터로 옮겼습니다. 다른 부서도 자기 컴퓨터에 따로 설치해 쓸 수 있게 하려는 것이었습니다. 맥에서 되던 PDF 불러오기가 윈도우에서는 되지 않아 변환 도구를 따로 설치했습니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;구조는-단순하게-두었다&quot;&gt;구조는 단순하게 두었다&lt;/h2&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;서버는 파이썬으로 만든 프로그램이고, 자료는 SQLite 파일 하나에 들어갑니다. SQLite는 별도 서버 없이 파일 하나로 쓰는 데이터베이스입니다. 사무실에 늘 켜 두는 컴퓨터 한 대면 됩니다.&lt;/p&gt;
+
+&lt;p&gt;회사 시스템의 자료는 AI가 조회만 해서 엑셀로 정리한 뒤 대시보드에 올립니다. 로그인은 제가 직접 하고, 저장이나 승인 버튼은 누르지 못하게 규칙으로 정해 두었습니다.&lt;/p&gt;
+
+&lt;p&gt;직원이 쓰는 화면은 이렇습니다. 과업을 고르고 지난주에 한 일과 이번 주에 할 일을 적습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;입력한 글은 부서 전체 표의 해당 과업 칸에 이름과 함께 들어갑니다. 회의 때는 이 표를 그대로 보고, 필요하면 PDF나 한글 파일로 내려받습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;두 칸을 확대하면 이렇습니다. 위는 팀에서 정리한 요약, 아래는 직원이 적은 일지입니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;같은 자료에 수금 자료를 더하면 대시보드가 됩니다. 아래쪽 ‘결론’은 그때그때 자료로 계산한 문장입니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;가장-많이-틀린-것은-날짜였다&quot;&gt;가장 많이 틀린 것은 날짜였다&lt;/h2&gt;
+
+&lt;p&gt;기록을 다시 읽어 보니 같은 자리에서 여러 번 틀린 것은 수금 계산이 아니라 ‘이번 주’였습니다.&lt;/p&gt;
+
+&lt;p&gt;12월 7일, 직원들이 입력을 시작했는데 표에 아무것도 보이지 않았습니다. 12월 11일에는 지난주 표에 적은 ‘이번 주 업무’가 새 표의 ‘지난주 업무’로 넘어오지 않는 것을 알았습니다. 같은 일을 두 번 적어야 했습니다. 그래서 두 칸을 아예 같은 자료로 묶었습니다.&lt;/p&gt;
+
+&lt;p&gt;그런데 일주일 뒤에 또 틀렸습니다. 12월 21일 표에서 입력칸을 열면 12월 7일과 14일 주가 나왔습니다. 그때 제가 적은 말입니다.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;“12/14가 전주가 되고 12/21이 이번주가 되어야 하는거 아냐?”&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;증상:&lt;/strong&gt; 입력칸의 날짜가 2주 앞으로 밀림. 직원이 다음 주 업무를 넣지 못함&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;원인:&lt;/strong&gt; 표를 여는 쪽과 입력칸 쪽이 각각 한 주씩 앞으로 당김&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;해결:&lt;/strong&gt; 한쪽은 표의 날짜를 그대로 넘기기만 하고, 계산은 한 곳에서만 함&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;사람끼리는 “이번 주”라고 하면 통합니다. 프로그램에는 통하지 않습니다. 금요일에 쓰는 ‘이번 주’와 월요일 회의에서 보는 ‘이번 주’는 다른 주입니다. 처음에 날짜 예시를 두 줄만 적어 주었다면 여러 번 고치지 않았을 것입니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;숫자가-맞지-않을-때는-사람이-먼저-알았다&quot;&gt;숫자가 맞지 않을 때는 사람이 먼저 알았다&lt;/h2&gt;
+
+&lt;p&gt;12월 4일에는 월별 근무 시간이 본인 기록과 맞지 않는다는 말이 직원들에게서 나왔습니다. 확인해 보니 프로그램의 덧셈은 맞았습니다. 가져온 자료가 모자랐습니다. 다른 부서 과업에 참여해 적은 시간이 빠져 있었고, 유급휴가도 세지 않았습니다.&lt;/p&gt;
+
+&lt;p&gt;이 일 뒤로 자료를 올릴 때마다 시간이 비는 날을 찾아 원인별로 나누게 했습니다. 계산이 맞는지보다 &lt;strong&gt;빠진 자료가 없는지&lt;/strong&gt;를 먼저 봅니다.&lt;/p&gt;
+
+&lt;p&gt;공정률도 비슷했습니다. 직원이 적은 값과 발주처에 낸 공정보고서의 값이 달랐고, 보고서를 올려도 제가 말해야만 고쳐졌습니다.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;“매번 너보고 수정하라고 해야만 수정이 되는거야?”&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;그 뒤로 프로그램이 매일 보고서 PDF를 읽어 계획과 실적, 기준월을 맞춥니다. 읽지 못한 파일은 짐작해서 채우지 않고 ‘판독 실패’라고 표시합니다.&lt;/p&gt;
+
+&lt;p&gt;최근에도 하나 틀렸습니다. 공개된 입찰 결과를 정리하면서 AI가 개찰 1순위 회사를 낙찰사로 적었습니다. 1순위가 심사에서 떨어지면 다음 순위로 넘어가는데, 그 뒤의 공고를 읽지 않은 것입니다. 낙찰사가 바뀐 사례를 찾아 고치고, 이제는 1순위와 낙찰을 다른 말로 구분합니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;쓰는-사람이-늘자-새-문제가-나왔다&quot;&gt;쓰는 사람이 늘자 새 문제가 나왔다&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;동시에 고치기.&lt;/strong&gt; 처음에는 한 사람이 수정하면 다른 사람은 기다려야 했습니다. 금요일에 여럿이 몰리면 쓸 수 없는 방식입니다. 이때는 이렇게 물었습니다.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;“수정을 모든 직원이 동시에 해도 작성이 되도록 할수 있지? 문제가 있다면 먼저 알려줘”&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;답을 듣고 칸 단위로 합치는 방식을 골랐습니다. 서로 다른 칸은 그대로 합치고, 같은 칸을 다르게 고쳤을 때만 누가 먼저 고쳤는지 보여 주고 묻습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;글 모양.&lt;/strong&gt; 사람마다 쓰는 방식이 달라 표가 읽기 어려웠습니다. ‘한 줄에 한 가지 일, 날짜는 뒤 괄호’로 정하고, 입력칸에 예시를 넣고 점이 자동으로 붙게 했습니다. 안내문보다 입력칸을 바꾸는 편이 나았습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;접속 끊김.&lt;/strong&gt; 12월 9일 오후 몇 분 동안 접속이 되지 않았습니다. 사무실 인터넷이 잠깐 끊긴 뒤 외부 연결 통로가 회복되지 못한 것이었습니다. 연결 방식을 더 안정적인 것으로 바꿨습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;디자인.&lt;/strong&gt; 기능이 늘수록 화면은 지저분해졌습니다. 한 번은 “누가봐도 좀 세련되고 깔끔 신박하게 해줄수 없어?”라고 했고, 그 뒤로는 바로 고치게 하지 않고 시안 두세 개를 먼저 받아 골랐습니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;휴대폰-메모와-회의록&quot;&gt;휴대폰 메모와 회의록&lt;/h2&gt;
+
+&lt;p&gt;12월 29일에는 휴대폰용 빠른 메모를 만들었습니다. 현장이나 이동 중에 떠오른 일을 글, 사진, 녹음으로 남기고, 사무실에서 과업을 골라 주간업무로 보냅니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;p&gt;1월 1일에는 녹음을 글로 바꾸는 버튼을 더했습니다. 처음에는 회사 컴퓨터 안에서만 바꾸게 했습니다. 자료가 밖으로 나가지 않으니 안전하지만 느렸습니다. 대본이 있는 20분 28초짜리 가상 회의를 만들어 비교했습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;방법&lt;/th&gt;
+      &lt;th&gt;걸린 시간&lt;/th&gt;
+      &lt;th&gt;글자 정확도&lt;/th&gt;
+      &lt;th&gt;말한 사람 구분&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;회사 컴퓨터&lt;/td&gt;
+      &lt;td&gt;12~24분&lt;/td&gt;
+      &lt;td&gt;95.4%&lt;/td&gt;
+      &lt;td&gt;89%&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;외부 AI (GPT-6.3 Astra)&lt;/td&gt;
+      &lt;td&gt;47초&lt;/td&gt;
+      &lt;td&gt;98.4%&lt;/td&gt;
+      &lt;td&gt;95%&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;회의록까지 이어서 만들면 1분 35초였습니다. 다만 외부로 보내는 방식은 제 녹음만, 제가 직접 고를 때만 쓰게 막아 두었습니다. 아직은 가상 회의로만 시험했습니다. 실제 회의에 쓰기 전에 회사의 보안 확인이 먼저입니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;전과-후&quot;&gt;전과 후&lt;/h2&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;일&lt;/th&gt;
+      &lt;th&gt;전&lt;/th&gt;
+      &lt;th&gt;지금&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;주간업무 작성&lt;/td&gt;
+      &lt;td&gt;팀별 한글 파일&lt;/td&gt;
+      &lt;td&gt;각자 입력, 표에 자동으로 모임&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;공정률 확인&lt;/td&gt;
+      &lt;td&gt;보고서를 열어 비교&lt;/td&gt;
+      &lt;td&gt;매일 자동 대조&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;수금 현황&lt;/td&gt;
+      &lt;td&gt;별도 엑셀&lt;/td&gt;
+      &lt;td&gt;대시보드에서 연도별로 봄&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;보관&lt;/td&gt;
+      &lt;td&gt;파일마다 따로&lt;/td&gt;
+      &lt;td&gt;매일 새벽 암호를 걸어 백업&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;h2 id=&quot;아직-안-된-것&quot;&gt;아직 안 된 것&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;모두가 쓰지는 않습니다.&lt;/strong&gt; 많은 주에는 15명이 일지를 썼지만, 연말 주에는 6명이었습니다. 미입력 알림을 넣었어도 습관은 프로그램만으로 생기지 않습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;시간이 얼마나 줄었는지 재지 않았습니다.&lt;/strong&gt; 얼마나 편해졌는지 숫자로 말할 근거가 없습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;코드를 제가 쓰지 않았습니다.&lt;/strong&gt; 고장이 나면 AI에게 원인부터 물어야 합니다. 그래서 고치기 전에 사본을 남기고, 바꾼 내용을 날짜별로 기록하게 했습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;자동으로 읽은 값도 확인이 필요합니다.&lt;/strong&gt; 위의 낙찰사 오류처럼 그럴듯하게 틀립니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;비슷한-일을-시작한다면&quot;&gt;비슷한 일을 시작한다면&lt;/h2&gt;
+
+&lt;p&gt;제가 다시 한다면 이 순서로 하겠습니다.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;매주 반복해서 쓰는 표 하나를 고릅니다. 새 양식을 만들지 않습니다.&lt;/li&gt;
+  &lt;li&gt;만들기 전에 계획서를 받습니다. 누가 쓰고 누가 보는지부터 정합니다.&lt;/li&gt;
+  &lt;li&gt;지어낸 자료로 시험판을 돌려 봅니다.&lt;/li&gt;
+  &lt;li&gt;날짜와 금액은 말로 설명하지 말고 예시를 적어 줍니다.&lt;/li&gt;
+  &lt;li&gt;고치기 전 사본과 매일 백업을 첫 주에 만듭니다. 저는 자동 백업을 한 달이 지나서야 넣었습니다.&lt;/li&gt;
+  &lt;li&gt;쓰는 사람의 불평을 그대로 지시로 옮깁니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;첫 지시는 이 정도면 충분합니다. 제가 겪은 실수를 반영해 다시 쓴 예시입니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-text highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;첨부한 주간업무표를 웹 화면으로 옮기려고 해. 바로 만들지 말고 계획서부터 써줘.
+
+- 쓰는 사람: 부서 직원 전원 / 보는 사람: 부서장과 직원
+- 같은 표를 여럿이 동시에 고칠 수 있어야 해
+- 12월 21일(월) 표의 지난주 업무는 12/14~12/18, 이번주 업무는 12/21~12/25야
+- 지난주 업무는 앞 표의 이번주 업무를 그대로 이어서 보여줘
+- 시험은 지어낸 자료로만 하고, 고치기 전에는 항상 사본을 남겨줘
+- 안 되는 것이나 확인하지 못한 것은 먼저 알려줘
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;배운-것&quot;&gt;배운 것&lt;/h2&gt;
+
+&lt;p&gt;AI에게 일을 맡기면 만드는 시간은 짧아집니다. 대신 정하는 일이 남습니다. 수금은 부가세를 넣고 볼 것인가, 이번 주는 언제부터인가, 누가 누구의 글을 고쳐도 되는가. 600번 남짓한 지시를 다시 읽어 보니 많은 부분이 이런 결정이었습니다.&lt;/p&gt;
+
+&lt;p&gt;기능을 더하는 말만큼 빼는 말도 많았습니다. “필요없는것 같어”, “하나로 합쳐줘” 같은 지시입니다. AI는 설명과 표를 자꾸 늘립니다. 무엇을 지울지는 매주 그 화면을 보는 사람이 정해야 했습니다.&lt;/p&gt;
+
+&lt;p&gt;다음에는 2026년 한 해의 결과보고서를 이 자료로 마무리할 계획입니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;사용한-도구&quot;&gt;사용한 도구&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://claude.com/claude-code&quot;&gt;Claude Code&lt;/a&gt;, &lt;a href=&quot;https://openai.com/codex/&quot;&gt;Codex&lt;/a&gt;: 계획, 코드 작성, 시험, 기록&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.python.org/&quot;&gt;Python&lt;/a&gt;, &lt;a href=&quot;https://sqlite.org/&quot;&gt;SQLite&lt;/a&gt;: 서버와 자료 저장&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://github.com/SYSTRAN/faster-whisper&quot;&gt;faster-whisper&lt;/a&gt;: 회사 컴퓨터 안에서 녹음을 글로 바꾸기&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;em&gt;이 글은 실제 작업 기록을 바탕으로 AI가 초안을 썼습니다. 수치는 2027년 1월 1일 기준입니다.&lt;/em&gt;&lt;/p&gt;
+
+    &lt;p&gt;&lt;a href=&quot;https://maestro4u.kr/blog/weekly-report-dashboard-36-days/&quot;&gt;주간업무표에서 부서 대시보드까지, AI와 함께 만든 36일&lt;/a&gt; was originally published by Hoon Kim at &lt;a href=&quot;https://maestro4u.kr&quot;&gt;Maestro for You&lt;/a&gt; on January 01, 2027.&lt;/p&gt;
+  </content>
+</entry>
 
 
 <entry>
@@ -333,9 +612,6 @@
     &lt;p&gt;&lt;a href=&quot;https://maestro4u.kr/blog/tailscale-windows-app-remote-access/&quot;&gt;Tailscale과 Windows App으로 사무실 PC 원격접속하기&lt;/a&gt; was originally published by Hoon Kim at &lt;a href=&quot;https://maestro4u.kr&quot;&gt;Maestro for You&lt;/a&gt; on October 16, 2026.&lt;/p&gt;
   </content>
 </entry>
-
-
-
 
 
 
