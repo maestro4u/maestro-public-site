@@ -11583,7 +11583,7 @@
       "scope": "direct",
       "origin": "google-gemini/demolab",
       "created": "2026-12-08T16:24:26Z",
-      "modified": "2026-12-10T07:36:09+09:00",
+      "modified": "2027-01-01T02:45:48.046781+00:00",
       "installed_at": "2026-12-09T22:43:22.230213+00:00",
       "saved_at": "2026-12-09T22:43:22.230213+00:00",
       "manual": false,
@@ -11607,8 +11607,8 @@
           },
           "installed_copy": {
             "local_policy_overrides": false,
-            "upstream_byte_identical": true,
-            "note": "Skill folder copied byte-identical; repository LICENSE added. scripts/node_modules and the Playwright browser cache are runtime files, not part of the package."
+            "upstream_byte_identical": false,
+            "note": "ws 8.23.1→8.23.4 보안 업데이트. 로컬 수정본입니다. scripts/package-lock.json의 크기와 SHA256은 수정본 기준이며 GitHub 링크는 수정 전 원문입니다."
           },
           "bundle": {
             "id": "nano-banana-parallax-skill",
@@ -11651,8 +11651,10 @@
             {
               "path": "scripts/package-lock.json",
               "bytes": 37898,
-              "sha256": "c709e4dd47c43712b132ff80859e61d0b2426351cd68fad6dc3e1efb57f6c691",
-              "url": "https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax/scripts/package-lock.json"
+              "sha256": "2a9cec10a8bcb9df26d987ca6ce34decc658dc0234988c7c7e1d9007dda61bbf",
+              "url": "https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax/scripts/package-lock.json",
+              "upstream_sha256": "c709e4dd47c43712b132ff80859e61d0b2426351cd68fad6dc3e1efb57f6c691",
+              "origin": "로컬 수정본. URL은 ws 8.23.1을 사용한 수정 전 원문입니다."
             },
             {
               "path": "LICENSE",
@@ -11661,7 +11663,7 @@
               "url": "https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/LICENSE"
             }
           ],
-          "dependency_audit": "Node >=22. npm ci installs @google/genai, playwright and sharp from the pinned package-lock.json. QA uses Playwright chromium-headless-shell. Image generation calls the Gemini API with the user GEMINI_API_KEY; the built site makes no API calls.",
+          "dependency_audit": "Node >=22. npm ci installs @google/genai, playwright and sharp from the locally updated package-lock.json (ws 8.23.4). QA uses Playwright chromium-headless-shell. Image generation calls the Gemini API with the user GEMINI_API_KEY; the built site makes no API calls.",
           "redistribution_review": "Apache-2.0 allows redistribution with the license notice; the catalog provides pinned source links and file metadata.",
           "install_ready": false,
           "runtime_verified": false,
@@ -11674,6 +11676,14 @@
               "version": "1.0.0",
               "date": "2026-12-10",
               "summary": "google-gemini/demolab 고정 커밋의 2.5D 스크롤 패럴랙스 웹페이지 스킬 설치. Codex 원본과 Claude 공유 연결. 스크립트 의존성과 검사용 Chromium 설치. 플러그인 설치는 쓰지 않음. 그림 생성에는 Gemini API 키가 필요함."
+            },
+            {
+              "id": "direct-nano-banana-parallax",
+              "name": "nano-banana-parallax",
+              "action": "update",
+              "version": "1.0.0",
+              "date": "2027-01-01",
+              "summary": "ws 8.23.1→8.23.4 보안 업데이트"
             }
           ],
           "uninstall": {
@@ -11681,7 +11691,7 @@
             "owned_links": "only the Claude link pointing to this Codex original",
             "shared_runtime": "Playwright browser cache may be shared; keep",
             "user_outputs": "retain mockups",
-            "recovery": "reinstall the pinned commit and run npm ci"
+            "recovery": "Restore the pinned commit, reapply the ws 8.23.4 lockfile update, verify SHA256 and run npm ci."
           }
         },
         "texts": {}
@@ -11694,6 +11704,14 @@
           "version": "1.0.0",
           "date": "2026-12-10",
           "summary": "google-gemini/demolab 고정 커밋의 2.5D 스크롤 패럴랙스 웹페이지 스킬 설치. Codex 원본과 Claude 공유 연결. 스크립트 의존성과 검사용 Chromium 설치. 플러그인 설치는 쓰지 않음. 그림 생성에는 Gemini API 키가 필요함."
+        },
+        {
+          "id": "direct-nano-banana-parallax",
+          "name": "nano-banana-parallax",
+          "action": "update",
+          "version": "1.0.0",
+          "date": "2027-01-01",
+          "summary": "ws 8.23.1→8.23.4 보안 업데이트"
         }
       ],
       "references": [
@@ -11701,6 +11719,12 @@
           "title": "google-gemini/demolab 저장소",
           "url": "https://github.com/google-gemini/demolab",
           "purpose": "스킬 원본·스크립트·라이선스 확인",
+          "type": "official"
+        },
+        {
+          "title": "package-lock.json · 수정 전 원문",
+          "url": "https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax/scripts/package-lock.json",
+          "purpose": "ws 8.23.1→8.23.4 보안 업데이트. 로컬 수정본입니다. scripts/package-lock.json의 크기와 SHA256은 수정본 기준이며 GitHub 링크는 수정 전 원문입니다.",
           "type": "official"
         }
       ]

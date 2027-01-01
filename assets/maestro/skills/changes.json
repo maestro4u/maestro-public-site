@@ -396,6 +396,14 @@
       "date": "2027-01-01",
       "version": "2.14.0",
       "summary": "SkillSpector 2.14.0을 독립된 명령줄 도구로 등록했습니다. 기본 검사에는 --no-llm을 사용합니다."
+    },
+    {
+      "id": "direct-nano-banana-parallax",
+      "name": "nano-banana-parallax",
+      "action": "update",
+      "version": "1.0.0",
+      "date": "2027-01-01",
+      "summary": "ws 8.23.1→8.23.4 보안 업데이트"
     }
   ]
 }
