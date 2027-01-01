@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "entries": [
     {
       "id": "direct-ask-matt",
@@ -13041,6 +13041,113 @@
           }
         ]
       }
+    },
+    {
+      "id": "direct-skillspector",
+      "name": "skillspector",
+      "kind": "cli",
+      "title": "SkillSpector로 설치 전 AI 스킬 검사하기 (CLI)",
+      "category": "개발·검증",
+      "summary": "AI 스킬을 설치하기 전에 취약점과 악성 패턴을 검사합니다. 위험 점수는 검토를 돕는 지표입니다. LLM 분석을 켜면 선택한 AI 제공자에게 스킬 내용이 전송됩니다. --no-llm에서도 의존성 이름을 OSV.dev에 조회할 수 있습니다.",
+      "example": "skillspector scan <스킬 폴더> --no-llm",
+      "result": "위험 점수(0~100)와 검토 항목을 담은 터미널·JSON·Markdown 보고서",
+      "platforms": [
+        "Codex",
+        "Claude Code"
+      ],
+      "scope": "direct",
+      "origin": "NVIDIA/SkillSpector",
+      "modified": "2026-12-15T18:24:45.816031Z",
+      "installed_at": "2027-01-01T02:25:02.570468+00:00",
+      "saved_at": "2027-01-01T02:25:02.570468+00:00",
+      "manual": false,
+      "rank": 50,
+      "original": "SkillSpector: Security scanner for AI agent skills (Claude Code, Cursor, and similar). Scans skills for vulnerabilities, malicious patterns, and security risks before installation. Supports Git repos, URLs, zips, and local directories; runs static pattern checks and optional LLM semantic analysis; outputs terminal, JSON, and Markdown reports with risk scoring.",
+      "package": {
+        "manifest": {
+          "schema_version": "1.0",
+          "id": "direct-skillspector",
+          "kind": "cli",
+          "version": "2.14.0",
+          "license": "Apache-2.0",
+          "entrypoint": "README.md",
+          "source": {
+            "repository": "https://github.com/NVIDIA/SkillSpector",
+            "pypi_package": "https://pypi.org/project/skillspector/2.14.0/",
+            "git_tag": "v2.14.0",
+            "tag_commit": "507556b02a3025923859f9e6bc3b539d46ef8c4e",
+            "wheel_sha256": "c3e5b68d1094562676cfaf2b12c15935cac06f7b9e9916498cec6b61419109af",
+            "bundle_version": "2.14.0"
+          },
+          "bundle": {
+            "id": "skillspector-cli",
+            "skill_count": 0,
+            "skill_names": []
+          },
+          "files": [
+            {
+              "path": "README.md",
+              "bytes": 79595,
+              "sha256": "e452165b2d2c4217068ec44283641293d55fd8a49994e53bc9ac7795babb849f",
+              "url": "https://github.com/NVIDIA/SkillSpector/blob/507556b02a3025923859f9e6bc3b539d46ef8c4e/README.md"
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 10782,
+              "sha256": "9f8785b47596b2993a17a3fa8d747ae63126a2c5e80a9e77195a907273d71839",
+              "url": "https://github.com/NVIDIA/SkillSpector/blob/507556b02a3025923859f9e6bc3b539d46ef8c4e/LICENSE"
+            },
+            {
+              "path": "skillspector-2.14.0-py3-none-any.whl",
+              "bytes": 1405274,
+              "sha256": "c3e5b68d1094562676cfaf2b12c15935cac06f7b9e9916498cec6b61419109af",
+              "url": "https://files.pythonhosted.org/packages/2e/41/daeae520d50b40641eea81f4da62f507bd041ead1839f5dafc41e54a3494/skillspector-2.14.0-py3-none-any.whl"
+            }
+          ],
+          "network": "LLM 분석을 켜면 선택한 AI 제공자에게 스킬 내용이 전송됩니다. --no-llm에서도 의존성 이름을 OSV.dev에 조회할 수 있습니다.",
+          "dependency_audit": "uv 독립 환경과 Python 3.13을 사용합니다. MCP 확장, 에이전트 확장, 자동 실행 훅은 제외합니다.",
+          "install_command": "uv tool install --python 3.13 'skillspector==2.14.0'",
+          "install_ready": false,
+          "runtime_verified": false,
+          "runtime_note": "검사 결과로 안전을 보장할 수 없습니다.",
+          "history": [
+            {
+              "id": "direct-skillspector",
+              "name": "skillspector",
+              "action": "install",
+              "date": "2027-01-01",
+              "version": "2.14.0",
+              "summary": "SkillSpector 2.14.0을 독립된 명령줄 도구로 등록했습니다. 기본 검사에는 --no-llm을 사용합니다."
+            }
+          ],
+          "uninstall": {
+            "command": "uv tool uninstall skillspector",
+            "owned": "SkillSpector 전용 환경과 실행 파일",
+            "shared_runtime": "uv와 Python 유지",
+            "user_outputs": "검사 대상과 기존 보고서 보존",
+            "recovery": "uv tool install --python 3.13 'skillspector==2.14.0'"
+          }
+        },
+        "texts": {}
+      },
+      "history": [
+        {
+          "id": "direct-skillspector",
+          "name": "skillspector",
+          "action": "install",
+          "date": "2027-01-01",
+          "version": "2.14.0",
+          "summary": "SkillSpector 2.14.0을 독립된 명령줄 도구로 등록했습니다. 기본 검사에는 --no-llm을 사용합니다."
+        }
+      ],
+      "references": [
+        {
+          "title": "SkillSpector 2.14.0 · PyPI",
+          "url": "https://pypi.org/project/skillspector/2.14.0/",
+          "purpose": "배포 파일과 SHA256 확인",
+          "type": "official"
+        }
+      ]
     }
   ],
   "counting": "직접 관리 항목은 실제 원본 경로로 중복 제거. 플러그인은 등록된 출처별 항목으로 구분. 예시 요청은 제안이며 사용 실적이 아님. 최근순은 SKILL.md 파일 수정 시각. 별도 앱에서 세션에 제공하는 미등록 확장과 내장 명령은 제외. 스킬이 아닌 명령줄 도구는 kind: cli로 표시해 함께 기록하며 카드 표지에 CLI로 나타냄.",

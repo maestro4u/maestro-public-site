@@ -388,6 +388,14 @@
       "version": "미확인",
       "date": "2026-12-30",
       "summary": "Stamp를 설치하고 용도와 파일 정보를 등록했습니다. 스킬 작성자·저장소·라이선스가 확인되지 않아 원문과 ZIP은 공개하지 않습니다."
+    },
+    {
+      "id": "direct-skillspector",
+      "name": "skillspector",
+      "action": "install",
+      "date": "2027-01-01",
+      "version": "2.14.0",
+      "summary": "SkillSpector 2.14.0을 독립된 명령줄 도구로 등록했습니다. 기본 검사에는 --no-llm을 사용합니다."
     }
   ]
 }
